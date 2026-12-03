@@ -10,7 +10,9 @@ domain, starbase.domain, by doing what you would do on a real one:
 
 It takes about ten minutes and assumes you know nothing about email authentication.
 
-**Play it:** https://www.palisade.email/games/dmarc-starfighter (with the world leaderboard)
+**Play it:** https://palisadeemail.github.io/dmarc-starfighter/
+
+Or play it on [palisade.email](https://www.palisade.email/games/dmarc-starfighter), which has the world leaderboard.
 
 Made by [Palisade](https://www.palisade.email), which does this for real domains.
 Want to see where your own domain stands? Run the free
