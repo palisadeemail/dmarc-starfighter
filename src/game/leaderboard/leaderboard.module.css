@@ -1,0 +1,413 @@
+/*
+ * The standalone world board.
+ *
+ * The game's own face and palette, but laid out as a page rather than as a
+ * screen inside the 4:3 cabinet: it scrolls, it sits under the site header,
+ * and it has no fixed height to fight for.
+ *
+ * The @font-face is repeated from route.module.css because a CSS module's font
+ * families do not cross module boundaries and this page never mounts the game.
+ * Keep the two declarations identical - the game page and this one are two
+ * halves of one route, and a face that changes when you cross the tab rail is
+ * the tell that they are not.
+ */
+@font-face {
+  font-family: "Signal Pixel Text";
+  src:
+    url("/games/dmarc-starfighter/fonts/DepartureMono-Regular.woff2") format("woff2"),
+    url("/games/dmarc-starfighter/fonts/DepartureMono-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.page {
+  --ink: #020710;
+  --line: #315b80;
+  --blue-soft: #78b8f3;
+  --white: #f2f6fa;
+  --amber: #ffd65a;
+  --green: #55dc84;
+  --body: #c5d7e5;
+  --pixel-font: "Signal Pixel Text", monospace;
+  color: var(--body);
+  color-scheme: dark;
+  font: 500 16px/1.6 var(--pixel-font);
+  /* Carries its own background: this page sits outside the game stage and
+     would otherwise inherit the site's light body, which puts every one of
+     these light-on-dark colours on white. */
+  background:
+    linear-gradient(rgba(1, 8, 18, 0.82), rgba(1, 8, 18, 0.94)),
+    url("/games/dmarc-starfighter/production-v4/social/world-signal-board-bg-v1.png") center top / cover no-repeat,
+    linear-gradient(rgba(56, 151, 241, 0.035) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(56, 151, 241, 0.035) 2px, transparent 2px),
+    var(--ink);
+  background-size: auto, cover, 24px 24px, 24px 24px, auto;
+  background-attachment: scroll, fixed, scroll, scroll, scroll;
+}
+
+/* The house gutter is 25px minimum at every breakpoint; 28px here holds it
+   with a pixel to spare once the panel's 4px border is counted. */
+.inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 28px 76px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.tabs a,
+.tabs span {
+  padding: 10px 18px;
+  border: 3px solid var(--line);
+  border-radius: 10px;
+  corner-shape: bevel;
+  color: var(--blue-soft);
+  background: #061526;
+  box-shadow: 4px 4px 0 #001429;
+  font: 700 12px/1 var(--pixel-font);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.tabs a:hover,
+.tabs a:focus-visible {
+  color: var(--white);
+  border-color: #9fcaf1;
+  background: #17486d;
+}
+
+.tabs span[aria-current] {
+  color: var(--green);
+  border-color: var(--green);
+  background: #092618;
+  box-shadow: 4px 4px 0 #0b4e29;
+}
+
+.hero {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--pixel-font);
+  font-size: clamp(30px, 4.6vw, 52px);
+  font-style: italic;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: 0.02em;
+  text-shadow: 4px 4px 0 #00519c;
+}
+
+.clock {
+  display: grid;
+  justify-items: end;
+  flex: none;
+  min-width: 200px;
+  padding: 12px 16px;
+  border: 3px solid var(--line);
+  border-radius: 10px;
+  corner-shape: bevel;
+  background: #030b15;
+}
+
+.clock span { color: #9fc8e9; font-size: 10px; letter-spacing: 0.12em; }
+.clock strong { color: var(--amber); font-size: 24px; letter-spacing: 0.1em; }
+.clock small { color: var(--blue-soft); font-size: 10px; letter-spacing: 0.08em; }
+
+.scopes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 200px));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.scopes a {
+  padding: 12px;
+  border: 3px solid #9fcaf1;
+  border-radius: 6px;
+  corner-shape: bevel;
+  color: var(--white);
+  background: #10243a;
+  box-shadow: inset 2px 2px 0 #2f628f, inset -2px -2px 0 #020a13, 4px 4px 0 #003d76;
+  font: 700 12px/1.25 var(--pixel-font);
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-decoration: none;
+}
+
+.scopes a:hover,
+.scopes a:focus-visible {
+  border-color: var(--white);
+  background: #17486d;
+  transform: translate(-1px, -1px);
+}
+
+.scopes .scopeOn {
+  color: var(--green);
+  border-color: var(--green);
+  background: #092618;
+  box-shadow: inset 2px 2px 0 #1c6b3f, inset -2px -2px 0 #020a13, 4px 4px 0 #0b4e29;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 268px;
+  gap: 16px;
+  align-items: start;
+}
+
+.panel {
+  border: 4px solid var(--line);
+  border-radius: 10px;
+  corner-shape: bevel;
+  background: rgba(3, 11, 21, 0.95);
+  box-shadow: 6px 6px 0 #001429;
+}
+
+.panelLabel {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 14px;
+  border-bottom: 3px solid var(--line);
+  color: var(--blue-soft);
+  background: #030b15;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.panelLabel b { color: var(--green); }
+
+.board {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.board th {
+  padding: 9px 14px;
+  color: var(--blue-soft);
+  background: #061526;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: left;
+}
+
+.board th:first-child { width: 76px; }
+.board th:nth-child(3) { width: 122px; text-align: right; }
+.board th:nth-child(4) { width: 74px; text-align: center; }
+.board th:last-child { width: 78px; text-align: right; }
+
+.board td {
+  padding: 10px 14px;
+  border-top: 2px solid #183b5e;
+  color: #dceaf4;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.board td:first-child { color: var(--amber); font-weight: 900; }
+.board td:nth-child(3) { color: #fff; font-size: 15px; font-weight: 900; text-align: right; }
+.board td:nth-child(4) { color: #fff; font-weight: 900; text-align: center; }
+.board td:last-child { color: #9fc8e9; text-align: right; }
+.board tbody tr:hover td { background: rgba(56, 151, 241, 0.08); }
+.podium td { background: rgba(255, 214, 90, 0.06); }
+.podium td:first-child { font-size: 16px; }
+.verified { color: var(--green); }
+
+.empty { margin: 0; padding: 40px 14px; color: var(--blue-soft); font-size: 14px; }
+
+.boardFoot {
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 3px solid var(--line);
+  color: #9fc8e9;
+  background: #030b15;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.signal {
+  /* Follows the board down. The table is the tall column, and the one row the
+     reader is looking for is their own. 96px clears the site header. */
+  position: sticky;
+  top: 96px;
+  display: grid;
+  justify-items: start;
+  padding: 18px;
+  border: 4px solid var(--green);
+  border-radius: 10px;
+  corner-shape: bevel;
+  background: rgba(4, 21, 15, 0.95);
+  box-shadow: 6px 6px 0 #001429;
+}
+
+.signalLabel { margin: 0; color: var(--green); font-size: 10px; font-weight: 900; letter-spacing: 0.16em; }
+.signalRank { margin: 6px 0 0; color: var(--white); font-size: 44px; line-height: 1; text-shadow: 4px 4px 0 #0b4e29; }
+.signalName { margin: 8px 0 0; color: var(--blue-soft); font-size: 12px; letter-spacing: 0.06em; }
+
+.signalFacts { display: grid; gap: 7px; width: 100%; margin: 14px 0 0; }
+.signalFacts > div { display: flex; justify-content: space-between; gap: 10px; }
+.signalFacts dt { color: #9fc8e9; font-size: 10px; letter-spacing: 0.1em; }
+.signalFacts dd { margin: 0; color: #fff; font-size: 12px; font-weight: 900; }
+
+.signal small { margin-top: 14px; color: #9fc8e9; font-size: 11px; line-height: 1.5; }
+
+.signalCta,
+.play,
+.shareButton {
+  border: 3px solid #9fcaf1;
+  border-radius: 6px;
+  corner-shape: bevel;
+  color: var(--white);
+  background: #10243a;
+  box-shadow: inset 2px 2px 0 #2f628f, inset -2px -2px 0 #020a13, 4px 4px 0 #003d76;
+  font: 700 12px/1.25 var(--pixel-font);
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.signalCta { width: 100%; margin-top: 16px; padding: 12px; }
+
+.signalCta:hover,
+.signalCta:focus-visible,
+.play:hover,
+.play:focus-visible,
+.shareButton:hover,
+.shareButton:focus-visible {
+  border-color: var(--white);
+  background: #17486d;
+  transform: translate(-1px, -1px);
+}
+
+.shareBar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.shareButton { min-height: 44px; padding: 12px 16px; }
+
+.play {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 15px 26px;
+  color: var(--ink);
+  border-color: #bdf4ce;
+  background: var(--green);
+  box-shadow: inset 3px 3px 0 #d9ffe4, inset -3px -3px 0 #23804a, 5px 5px 0 #0b4e29;
+  font-size: 14px;
+}
+
+.play:hover,
+.play:focus-visible { color: var(--ink); background: #6ff09a; }
+
+.prose { max-width: 68ch; margin-top: 56px; }
+
+.prose h2 {
+  margin: 40px 0 14px;
+  color: var(--white);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.prose h2:first-child { margin-top: 0; }
+.prose p { margin: 0 0 16px; }
+.prose code { color: var(--amber); font-family: var(--pixel-font); font-size: 14px; }
+
+.prose a {
+  color: var(--blue-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose a:hover { color: #a8d2f8; }
+
+/* The one table on this page that never changes. Scrolls inside itself rather
+   than pushing the page sideways on a narrow phone. */
+.rankWrap { margin: 0 0 12px; overflow-x: auto; }
+
+.rankTable {
+  width: 100%;
+  min-width: 380px;
+  border-collapse: collapse;
+  border: 3px solid var(--line);
+  border-radius: 10px;
+  corner-shape: bevel;
+  background: rgba(3, 11, 21, 0.95);
+}
+
+.rankTable th,
+.rankTable td {
+  padding: 10px 14px;
+  border-top: 2px solid #183b5e;
+  font-size: 13px;
+  text-align: left;
+}
+
+.rankTable thead th {
+  border-top: 0;
+  color: var(--blue-soft);
+  background: #061526;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.rankTable tbody th { width: 74px; color: var(--amber); font-size: 16px; font-weight: 900; }
+.rankTable td { color: #dceaf4; }
+.rankTable td:first-of-type { color: #fff; font-weight: 900; }
+
+.rankNote { color: #9fc8e9; font-size: 14px; }
+
+.faq { margin: 0; }
+.faq dt { margin-top: 20px; color: var(--white); font-size: 16px; font-weight: 700; }
+.faq dd { margin: 8px 0 0; }
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 880px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .hero { display: grid; }
+  .clock { justify-items: start; }
+  /* One column puts the panel after a 25-row table, which is a long way to
+     scroll for the one row the reader came for. It leads instead. */
+  .signal { position: static; order: -1; }
+}
+
+@media (max-width: 560px) {
+  .inner { padding: 22px 25px 60px; }
+  .scopes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .board th:first-child { width: 52px; }
+  .board th:nth-child(3) { width: 88px; }
+  .board th:nth-child(4) { width: 52px; }
+  .board th:last-child { width: 56px; }
+  .board th,
+  .board td { padding: 9px 7px; font-size: 11px; }
+  .board td:nth-child(3) { font-size: 12px; }
+  .shareBar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shareBar > :last-child { grid-column: 1 / -1; }
+}

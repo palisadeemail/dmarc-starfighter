@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "generationMode": "OpenAI built-in image generation",
+  "artDirection": "Original rich-color Super Nintendo-era pixel art with crisp clusters, dark navy outlines, industrial space hardware, and Palisade accent colors",
+  "rendering": {
+    "imageRendering": "pixelated",
+    "smoothing": false,
+    "spriteGridRule": "Use the integer cell size and ignore the declared unused edge pixels.",
+    "paletteRoles": {
+      "electricBlue": "player systems, scan, repair, shields",
+      "cleanGreen": "legitimate and verified mail sources",
+      "warningYellow": "unknown sources, telegraphs, service hardware",
+      "coralRed": "hostile traffic, damage, rejection pressure",
+      "gunmetal": "industrial spacecraft and structures"
+    }
+  },
+  "assets": [
+    {
+      "id": "player-fighter",
+      "path": "/games/dmarc-starfighter/production-v1/characters/player-fighter-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "frames": [
+        "idle-a", "idle-b", "thrust-a", "thrust-b",
+        "bank-left-a", "bank-left-b", "bank-right-a", "bank-right-b",
+        "roll-left-edge", "roll-left-mid", "roll-right-mid", "roll-right-edge",
+        "shield", "fire", "hit", "disabled"
+      ]
+    },
+    {
+      "id": "mason-comms",
+      "path": "/games/dmarc-starfighter/production-v1/characters/mason-ranger-cole-comms-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["idle", "blink", "speak-a", "speak-b", "warning", "success", "glitch-a", "glitch-b", "empty"]
+    },
+    {
+      "id": "casey-comms",
+      "path": "/games/dmarc-starfighter/production-v1/characters/casey-monroe-comms-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["idle", "blink", "speak-a", "speak-b", "warning", "success", "glitch-a", "glitch-b", "empty"]
+    },
+    {
+      "id": "eddie-comms",
+      "path": "/games/dmarc-starfighter/production-v1/characters/eddie-park-comms-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["idle", "blink", "speak-a", "speak-b", "warning", "success", "glitch-a", "glitch-b", "empty"]
+    },
+    {
+      "id": "arsenal",
+      "path": "/games/dmarc-starfighter/production-v1/common/arsenal-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "frames": [
+        "twin-shot", "spread-shot", "rail-shot", "hostile-bolt",
+        "power-pickup", "spread-pickup", "rail-pickup", "bomb-pickup",
+        "shield-pickup", "life-pickup", "report-pickup", "connection-core",
+        "scan-pulse", "aligned-module", "threat-warning", "evidence-diamond"
+      ]
+    },
+    {
+      "id": "effects",
+      "path": "/games/dmarc-starfighter/production-v1/common/effects-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "frames": [
+        "small-explosion-a", "small-explosion-b", "small-explosion-c", "small-explosion-d",
+        "large-explosion-a", "large-explosion-b", "large-explosion-c", "large-explosion-d",
+        "shield-impact", "shield-crack", "shield-break", "roll-afterimage",
+        "bomb-ignite", "bomb-ring", "scan-ring", "alignment-starburst"
+      ]
+    },
+    {
+      "id": "status-icons",
+      "path": "/games/dmarc-starfighter/production-v1/common/status-icons-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "frames": [
+        "domain-beacon", "connection-plug", "dns-record", "aggregate-report",
+        "spf-shield", "dkim-key", "alignment-link", "pass-star",
+        "security", "deliverability", "reputation", "life",
+        "threat", "unknown-source", "legitimate-source", "policy-gate"
+      ]
+    },
+    {
+      "id": "title-splash",
+      "path": "/games/dmarc-starfighter/production-v1/common/title-splash-background-v1.png",
+      "kind": "background",
+      "size": [1672, 941],
+      "safeOverlayZone": "upper-middle"
+    },
+    {
+      "id": "setup-background",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/shipyard-background-v1.png",
+      "kind": "scrolling-background",
+      "size": [1672, 941],
+      "chapter": 1
+    },
+    {
+      "id": "setup-enemies",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/enemies-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "chapter": 1,
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "rows": {
+        "scout": ["flight-a", "flight-b", "fire", "hit"],
+        "wing-interceptor": ["flight", "bank", "fire", "damaged"],
+        "armored-breacher": ["intact", "crack-a", "crack-b", "fire"],
+        "report-jammer": ["flight", "jam-a", "jam-b", "destroyed"]
+      }
+    },
+    {
+      "id": "dockbreaker",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/dockbreaker-sheet-v1.png",
+      "kind": "boss-sheet",
+      "size": [1536, 1024],
+      "chapter": 1,
+      "grid": { "columns": 3, "rows": 3, "cell": [512, 341], "unusedEdge": [0, 1] },
+      "frames": ["idle", "clamp-fire", "clamp-damaged", "crane-telegraph", "crane-sweep", "shutters-open", "core-exposed", "critical-damage", "destroyed"]
+    },
+    {
+      "id": "alignment-background",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/convoy-background-v1.png",
+      "kind": "scrolling-background",
+      "size": [1672, 941],
+      "chapter": 2
+    },
+    {
+      "id": "alignment-traffic-enemies",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/traffic-enemies-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "chapter": 2,
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "rows": {
+        "unknown-source": ["flight-a", "flight-b", "scan", "hostile-reveal"],
+        "authorized-sender": ["cruise-a", "cruise-b", "shield", "repaired"],
+        "mimic-fighter": ["disguise-a", "disguise-b", "reveal", "fire"],
+        "report-jammer": ["flight", "jam-a", "jam-b", "destroyed"]
+      }
+    },
+    {
+      "id": "mimic-array",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/mimic-array-sheet-v1.png",
+      "kind": "boss-sheet",
+      "size": [1254, 1254],
+      "chapter": 2,
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["idle", "copies-orbit", "scan", "false-core", "true-core", "radial-fire", "core-exposed", "critical-damage", "destroyed"]
+    },
+    {
+      "id": "enforcement-background",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/fortress-background-v1.png",
+      "kind": "scrolling-background",
+      "size": [1672, 941],
+      "chapter": 3
+    },
+    {
+      "id": "enforcement-enemies-traffic",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/enemies-traffic-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "chapter": 3,
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "rows": {
+        "wing-interceptor": ["flight", "bank", "fire", "hit"],
+        "armored-breacher": ["intact", "crack-a", "crack-b", "fire"],
+        "elite-spoofer": ["flight-a", "flight-b", "radial-fire", "hit"],
+        "legitimate-courier": ["cruise-a", "cruise-b", "warning", "shielded"]
+      }
+    },
+    {
+      "id": "spoof-dreadnought",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/spoof-dreadnought-sheet-v1.png",
+      "kind": "boss-sheet",
+      "size": [1254, 1254],
+      "chapter": 3,
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["shielded", "generators-active", "left-generator-exposed", "right-generator-exposed", "gun-deck-fire", "core-gate-open", "core-exposed", "critical-damage", "destroyed"]
+    },
+    {
+      "id": "monitoring-background",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/observatory-background-v1.png",
+      "kind": "scrolling-background",
+      "size": [1672, 941],
+      "chapter": 4
+    },
+    {
+      "id": "monitoring-signals-enemies",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/signals-enemies-sheet-v1.png",
+      "kind": "sprite-sheet",
+      "size": [1254, 1254],
+      "chapter": 4,
+      "grid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+      "rows": {
+        "unknown-report-source": ["flight-a", "flight-b", "scan", "hostile-reveal"],
+        "known-vendor": ["flight", "broken-auth", "repair", "restored"],
+        "hydra-fragment": ["flight-a", "flight-b", "split", "fire"],
+        "elite-jammer": ["flight", "jam", "fire", "destroyed"]
+      }
+    },
+    {
+      "id": "signal-hydra",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/signal-hydra-sheet-v1.png",
+      "kind": "boss-sheet",
+      "size": [1254, 1254],
+      "chapter": 4,
+      "grid": { "columns": 3, "rows": 3, "cell": [418, 418], "unusedEdge": [0, 0] },
+      "frames": ["idle", "scan", "threat-reveal", "heads-split", "rotating-fire", "vendor-protected", "core-exposed", "critical-damage", "destroyed"]
+    }
+  ],
+  "individualCharacterSheets": [
+    {
+      "id": "setup-scout",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/characters/scout-sheet-v1.png",
+      "chapter": 1,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight-a", "flight-b", "fire", "hit"]
+    },
+    {
+      "id": "setup-wing-interceptor",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/characters/wing-interceptor-sheet-v1.png",
+      "chapter": 1,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "bank", "fire", "damaged"]
+    },
+    {
+      "id": "setup-armored-breacher",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/characters/armored-breacher-sheet-v1.png",
+      "chapter": 1,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["intact", "crack-a", "crack-b", "fire"]
+    },
+    {
+      "id": "setup-report-jammer",
+      "path": "/games/dmarc-starfighter/production-v1/levels/setup/characters/report-jammer-sheet-v1.png",
+      "chapter": 1,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "jam-a", "jam-b", "destroyed"]
+    },
+    {
+      "id": "alignment-unknown-source",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/characters/unknown-source-sheet-v1.png",
+      "chapter": 2,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight-a", "flight-b", "scan", "hostile-reveal"]
+    },
+    {
+      "id": "alignment-authorized-sender",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/characters/authorized-sender-sheet-v1.png",
+      "chapter": 2,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["cruise-a", "cruise-b", "shield", "repaired"]
+    },
+    {
+      "id": "alignment-mimic-fighter",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/characters/mimic-fighter-sheet-v1.png",
+      "chapter": 2,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["disguise-a", "disguise-b", "reveal", "fire"]
+    },
+    {
+      "id": "alignment-report-jammer",
+      "path": "/games/dmarc-starfighter/production-v1/levels/alignment/characters/report-jammer-sheet-v1.png",
+      "chapter": 2,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "jam-a", "jam-b", "destroyed"]
+    },
+    {
+      "id": "enforcement-wing-interceptor",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/characters/wing-interceptor-sheet-v1.png",
+      "chapter": 3,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "bank", "fire", "hit"]
+    },
+    {
+      "id": "enforcement-armored-breacher",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/characters/armored-breacher-sheet-v1.png",
+      "chapter": 3,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["intact", "crack-a", "crack-b", "fire"]
+    },
+    {
+      "id": "enforcement-elite-spoofer",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/characters/elite-spoofer-sheet-v1.png",
+      "chapter": 3,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight-a", "flight-b", "radial-fire", "hit"]
+    },
+    {
+      "id": "enforcement-legitimate-courier",
+      "path": "/games/dmarc-starfighter/production-v1/levels/enforcement/characters/legitimate-courier-sheet-v1.png",
+      "chapter": 3,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["cruise-a", "cruise-b", "warning", "shielded"]
+    },
+    {
+      "id": "monitoring-unknown-report-source",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/characters/unknown-report-source-sheet-v1.png",
+      "chapter": 4,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight-a", "flight-b", "scan", "hostile-reveal"]
+    },
+    {
+      "id": "monitoring-known-vendor",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/characters/known-vendor-sheet-v1.png",
+      "chapter": 4,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "broken-auth", "repair", "restored"]
+    },
+    {
+      "id": "monitoring-hydra-fragment",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/characters/hydra-fragment-sheet-v1.png",
+      "chapter": 4,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight-a", "flight-b", "split", "fire"]
+    },
+    {
+      "id": "monitoring-elite-jammer",
+      "path": "/games/dmarc-starfighter/production-v1/levels/monitoring/characters/elite-jammer-sheet-v1.png",
+      "chapter": 4,
+      "grid": { "columns": 4, "rows": 1, "cell": [313, 313] },
+      "frames": ["flight", "jam", "fire", "destroyed"]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "workflow": "CHARACTER_ASSET_WORKFLOW.md",
+  "characters": [
+    {
+      "id": "mason",
+      "name": "Mason \"Ranger\" Cole",
+      "contractClass": "human-comms",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["mason-comms"],
+      "portraitVariants": {
+        "standard": "/games/dmarc-starfighter/mason-ranger-cole-snes.png",
+        "helmeted": "/games/dmarc-starfighter/mason-ranger-cole-helmet-snes-v1.png"
+      },
+      "stateAliases": { "idle-a": "idle", "idle-b": "idle", "talk-a": "speak-a", "talk-b": "speak-b", "signal-glitch": "glitch-a" },
+      "reducedMotionState": "idle-a"
+    },
+    {
+      "id": "casey",
+      "name": "Casey Monroe",
+      "contractClass": "human-comms",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["casey-comms"],
+      "portraitVariants": {
+        "standard": "/games/dmarc-starfighter/casey-monroe-snes.png",
+        "helmeted": "/games/dmarc-starfighter/casey-monroe-helmet-snes-v1.png",
+        "alienHelmeted": "/games/dmarc-starfighter/casey-monroe-alien-helmet-snes-v1.png"
+      },
+      "stateAliases": { "idle-a": "idle", "idle-b": "idle", "talk-a": "speak-a", "talk-b": "speak-b", "signal-glitch": "glitch-a" },
+      "reducedMotionState": "idle-a"
+    },
+    {
+      "id": "eddie",
+      "name": "Eddie Park",
+      "contractClass": "human-comms",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["eddie-comms"],
+      "portraitVariants": {
+        "standard": "/games/dmarc-starfighter/eddie-park-snes.png",
+        "helmeted": "/games/dmarc-starfighter/eddie-park-helmet-snes-v1.png",
+        "alienHelmeted": "/games/dmarc-starfighter/eddie-park-alien-helmet-snes-v1.png"
+      },
+      "stateAliases": { "idle-a": "idle", "idle-b": "idle", "talk-a": "speak-a", "talk-b": "speak-b", "signal-glitch": "glitch-a" },
+      "reducedMotionState": "idle-a"
+    },
+    {
+      "id": "player-fighter",
+      "name": "Signal Shield Fighter",
+      "contractClass": "player",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["player-fighter", "player-movement", "player-combat-damage"],
+      "reducedMotionState": "idle-a"
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "contractClass": "scout",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["scout-complete"],
+      "chapterVariants": {
+        "setup": { "name": "Beacon Tick", "faction": "Cinderbelt Raiders", "atlas": "setup-cinderbelt-raiders" },
+        "alignment": { "name": "Header Mite", "faction": "Meridian Mimics", "atlas": "alignment-meridian-mimics" },
+        "enforcement": { "name": "Policy Needle", "faction": "Obsidian Legion", "atlas": "enforcement-obsidian-legion" },
+        "monitoring": { "name": "Echo Seed", "faction": "Auric Watchers", "atlas": "monitoring-auric-watchers" }
+      },
+      "reducedMotionState": "fly-a"
+    },
+    {
+      "id": "wing-interceptor",
+      "name": "Wing Interceptor",
+      "contractClass": "wing",
+      "chapters": [1, 2, 3],
+      "assetIds": ["wing-complete"],
+      "chapterVariants": {
+        "setup": { "name": "Towblade", "faction": "Cinderbelt Raiders", "atlas": "setup-cinderbelt-raiders" },
+        "alignment": { "name": "Lookalike Talon", "faction": "Meridian Mimics", "atlas": "alignment-meridian-mimics" },
+        "enforcement": { "name": "Quarantine Cutter", "faction": "Obsidian Legion", "atlas": "enforcement-obsidian-legion" },
+        "monitoring": { "name": "Batch Stalker", "faction": "Auric Watchers", "atlas": "monitoring-auric-watchers" }
+      },
+      "reducedMotionState": "fly-a"
+    },
+    {
+      "id": "armored-breacher",
+      "name": "Armored Breacher",
+      "contractClass": "armored",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["armored-complete"],
+      "chapterVariants": {
+        "setup": { "name": "Bulk Breacher", "faction": "Cinderbelt Raiders", "atlas": "setup-cinderbelt-raiders" },
+        "alignment": { "name": "False-Flag Bastion", "faction": "Meridian Mimics", "atlas": "alignment-meridian-mimics" },
+        "enforcement": { "name": "Reject Ram", "faction": "Obsidian Legion", "atlas": "enforcement-obsidian-legion" },
+        "monitoring": { "name": "Archive Leviathan", "faction": "Auric Watchers", "atlas": "monitoring-auric-watchers" }
+      },
+      "reducedMotionState": "armor-intact"
+    },
+    {
+      "id": "report-jammer",
+      "name": "Report Jammer",
+      "contractClass": "jammer",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["jammer-complete"],
+      "chapterVariants": {
+        "setup": { "name": "Noise Dish", "faction": "Cinderbelt Raiders", "atlas": "setup-cinderbelt-raiders" },
+        "alignment": { "name": "Auth Fogger", "faction": "Meridian Mimics", "atlas": "alignment-meridian-mimics" },
+        "enforcement": { "name": "Rule Scrambler", "faction": "Obsidian Legion", "atlas": "enforcement-obsidian-legion" },
+        "monitoring": { "name": "Noise Bloom", "faction": "Auric Watchers", "atlas": "monitoring-auric-watchers" }
+      },
+      "reducedMotionState": "fly-a"
+    },
+    {
+      "id": "elite-spoofer",
+      "name": "Elite Spoofer",
+      "contractClass": "elite",
+      "chapters": [3, 4],
+      "assetIds": ["elite-complete"],
+      "reducedMotionState": "fly-a"
+    },
+    {
+      "id": "legitimate-sender",
+      "name": "Legitimate Sender",
+      "contractClass": "legitimate-sender",
+      "chapters": [2, 3, 4],
+      "assetIds": ["legitimate-sender-complete"],
+      "reducedMotionState": "cruise-a"
+    },
+    {
+      "id": "unknown-source",
+      "name": "Unknown Source",
+      "contractClass": "unknown-source",
+      "chapters": [2, 4],
+      "assetIds": ["unknown-source-complete"],
+      "reducedMotionState": "unresolved-a"
+    },
+    {
+      "id": "mimic-fighter",
+      "name": "Mimic Fighter",
+      "contractClass": "mimic-fighter",
+      "chapters": [2],
+      "assetIds": ["mimic-fighter-complete"],
+      "reducedMotionState": "disguise-a"
+    },
+    {
+      "id": "hydra-fragment",
+      "name": "Hydra Fragment",
+      "contractClass": "hydra-fragment",
+      "chapters": [4],
+      "assetIds": ["hydra-fragment-complete"],
+      "reducedMotionState": "fly-a"
+    },
+    {
+      "id": "dock-fan-turret",
+      "name": "Dock Fan Turret",
+      "contractClass": "turret",
+      "chapters": [1],
+      "assetIds": ["dock-fan-turret-complete"],
+      "reducedMotionState": "idle-a"
+    },
+    {
+      "id": "domain-beacon",
+      "name": "Protected Domain Beacon",
+      "contractClass": "domain-beacon",
+      "chapters": [1, 2, 3, 4],
+      "assetIds": ["domain-beacon-complete"],
+      "reducedMotionState": "healthy"
+    },
+    {
+      "id": "dockbreaker",
+      "name": "DNS Deadlock",
+      "contractClass": "boss",
+      "chapters": [1],
+      "assetIds": ["dockbreaker", "dockbreaker-destruction"],
+      "requiredStates": ["clamp-fire", "clamp-damaged", "crane-telegraph", "crane-sweep", "shutters-open", "core-exposed"],
+      "reducedMotionState": "idle"
+    },
+    {
+      "id": "mimic-array",
+      "name": "Mimic Array",
+      "contractClass": "boss",
+      "chapters": [2],
+      "assetIds": ["mimic-array", "mimic-array-destruction"],
+      "requiredStates": ["copies-orbit", "scan", "false-core", "true-core", "radial-fire", "core-exposed"],
+      "reducedMotionState": "idle"
+    },
+    {
+      "id": "spoof-dreadnought",
+      "name": "Spoof Dreadnought",
+      "contractClass": "boss",
+      "chapters": [3],
+      "assetIds": ["spoof-dreadnought", "spoof-dreadnought-destruction"],
+      "requiredStates": ["generators-active", "left-generator-exposed", "right-generator-exposed", "gun-deck-fire", "core-gate-open", "core-exposed"],
+      "stateAliases": { "idle": "shielded" },
+      "reducedMotionState": "idle"
+    },
+    {
+      "id": "signal-hydra",
+      "name": "Signal Hydra",
+      "contractClass": "boss",
+      "chapters": [4],
+      "assetIds": ["signal-hydra", "signal-hydra-destruction"],
+      "requiredStates": ["scan", "threat-reveal", "heads-split", "rotating-fire", "vendor-protected", "core-exposed"],
+      "reducedMotionState": "idle"
+    }
+  ]
+}

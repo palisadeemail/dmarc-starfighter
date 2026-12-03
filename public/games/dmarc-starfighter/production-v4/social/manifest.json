@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "purpose": "World leaderboard, score sharing, and Daily Dispatch visual system",
+  "generationMode": "OpenAI built-in image generation plus code-native dynamic UI",
+  "assets": [
+    {
+      "id": "world-signal-board-bg",
+      "path": "/games/dmarc-starfighter/production-v4/social/world-signal-board-bg-v1.png",
+      "size": [1600, 900],
+      "purpose": "World leaderboard backdrop with a quiet central-left UI field"
+    },
+    {
+      "id": "share-card-flight-bg",
+      "path": "/games/dmarc-starfighter/production-v4/social/share-card-flight-bg-v2.png",
+      "size": [1200, 630],
+      "purpose": "Dynamic Open Graph and native-share card background"
+    },
+    {
+      "id": "daily-dispatch-bg",
+      "path": "/games/dmarc-starfighter/production-v4/social/daily-dispatch-bg-v1.png",
+      "size": [1600, 900],
+      "purpose": "Final UTC day-close summary backdrop"
+    },
+    {
+      "id": "social-system-icons",
+      "path": "/games/dmarc-starfighter/production-v4/social/social-system-icons-v1.png",
+      "size": [1024, 1024],
+      "grid": { "columns": 4, "rows": 4, "cell": [256, 256] },
+      "frames": [
+        "world-globe",
+        "leaderboard-crown",
+        "daily-clock",
+        "rank-up",
+        "share",
+        "copy-link",
+        "daily-envelope",
+        "notification-beacon",
+        "verified-shield",
+        "streak-flame",
+        "rank-wings",
+        "challenge-fighters",
+        "report-flag",
+        "privacy-lock",
+        "calendar-sunrise",
+        "moderator-shield"
+      ]
+    }
+  ]
+}

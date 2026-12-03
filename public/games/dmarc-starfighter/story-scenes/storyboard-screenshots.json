@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "viewport": [
+    960,
+    540
+  ],
+  "scenes": [
+    {
+      "id": "campaign-opening",
+      "mode": "campaign-intro",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/campaign-opening.png",
+      "motionFrames": []
+    },
+    {
+      "id": "setup-intro",
+      "chapter": "setup",
+      "mode": "intro",
+      "cue": "00 · INTRO",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-intro.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-intro.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-intro-motion-b.png"
+      ],
+      "dialogueCue": "00 · INTRO",
+      "learningBeat": "The record publishes a reporting request; it does not create a direct software connection."
+    },
+    {
+      "id": "setup-uad",
+      "chapter": "setup",
+      "mode": "uad",
+      "cue": "00.5 · DMARC BRIEF",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-uad.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-uad.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-uad-motion-b.png"
+      ],
+      "dialogueCue": "00.5 · DMARC BRIEF",
+      "learningBeat": "rua requests aggregate reports; p=none asks for no DMARC enforcement."
+    },
+    {
+      "id": "setup-transition",
+      "chapter": "setup",
+      "mode": "transition",
+      "cue": "01 · REPORTING LINK",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-transition.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-transition.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-transition-motion-b.png"
+      ],
+      "dialogueCue": "01 · REPORTING LINK",
+      "learningBeat": "Publish the reporting request, then review the reports that arrive."
+    },
+    {
+      "id": "setup-wave",
+      "chapter": "setup",
+      "mode": "wave",
+      "cue": "02 · HOLD THE PUBLISH LANE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-wave.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-wave.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-wave-motion-b.png"
+      ],
+      "dialogueCue": "02 · HOLD THE PUBLISH LANE",
+      "learningBeat": "p=none observes. It does not ask receivers to quarantine or reject DMARC failures."
+    },
+    {
+      "id": "setup-boss",
+      "chapter": "setup",
+      "mode": "boss",
+      "cue": "03 · DNS DEADLOCK",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-boss.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-boss.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-boss-motion-b.png"
+      ],
+      "dialogueCue": "03 · DNS DEADLOCK",
+      "learningBeat": "Setup creates visibility. It does not block spoofing yet."
+    },
+    {
+      "id": "setup-milestone",
+      "chapter": "setup",
+      "mode": "milestone",
+      "cue": "04 · MISSION STEP COMPLETE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/setup-milestone.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-milestone.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/setup-milestone-motion-b.png"
+      ],
+      "dialogueCue": "04 · MISSION STEP COMPLETE",
+      "learningBeat": "Participating receivers may send aggregate reports to the software. p=none asks for no enforcement.",
+      "source": "story-scenes/milestones/setup-domain-link/frame-06-online-v3.png",
+      "cinematicFrames": [
+        "story-scenes/milestones/setup-domain-link/frame-01-offline-v3.png",
+        "story-scenes/milestones/setup-domain-link/frame-02-targeting-v3.png",
+        "story-scenes/milestones/setup-domain-link/frame-03-link-forming-v3.png",
+        "story-scenes/milestones/setup-domain-link/frame-04-handshake-v3.png",
+        "story-scenes/milestones/setup-domain-link/frame-05-power-cascade-v3.png",
+        "story-scenes/milestones/setup-domain-link/frame-06-online-v3.png"
+      ]
+    },
+    {
+      "id": "alignment-intro",
+      "chapter": "alignment",
+      "mode": "intro",
+      "cue": "00 · INTRO",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-intro.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-intro.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-intro-motion-b.png"
+      ],
+      "dialogueCue": "00 · INTRO",
+      "learningBeat": "A legitimate sender can still fail DMARC and need repair."
+    },
+    {
+      "id": "alignment-uad",
+      "chapter": "alignment",
+      "mode": "uad",
+      "cue": "00.5 · DMARC BRIEF",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-uad.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-uad.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-uad-motion-b.png"
+      ],
+      "dialogueCue": "00.5 · DMARC BRIEF",
+      "learningBeat": "DMARC passes when either SPF or DKIM passes and its domain aligns with the From domain."
+    },
+    {
+      "id": "alignment-transition",
+      "chapter": "alignment",
+      "mode": "transition",
+      "cue": "01 · SENDER CHECK",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-transition.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-transition.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-transition-motion-b.png"
+      ],
+      "dialogueCue": "01 · SENDER CHECK",
+      "learningBeat": "Verify a sender before deciding what a DMARC failure means."
+    },
+    {
+      "id": "alignment-wave",
+      "chapter": "alignment",
+      "mode": "wave",
+      "cue": "02 · SCAN, THEN ACT",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-wave.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-wave.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-wave-motion-b.png"
+      ],
+      "dialogueCue": "02 · SCAN, THEN ACT",
+      "learningBeat": "A DMARC failure means investigate and repair. It does not prove an attack."
+    },
+    {
+      "id": "alignment-boss",
+      "chapter": "alignment",
+      "mode": "boss",
+      "cue": "03 · MIMIC ARRAY",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-boss.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-boss.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-boss-motion-b.png"
+      ],
+      "dialogueCue": "03 · MIMIC ARRAY",
+      "learningBeat": "DMARC can pass through aligned SPF or aligned DKIM."
+    },
+    {
+      "id": "alignment-milestone",
+      "chapter": "alignment",
+      "mode": "milestone",
+      "cue": "04 · MISSION STEP COMPLETE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/alignment-milestone.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-milestone.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/alignment-milestone-motion-b.png"
+      ],
+      "dialogueCue": "04 · MISSION STEP COMPLETE",
+      "learningBeat": "One aligned SPF or DKIM path is enough for DMARC to pass.",
+      "source": "story-scenes/milestones/alignment-senders-identified-v1.png",
+      "cinematicFrames": [
+        "story-scenes/milestones/alignment-senders-cinematic/frame-01-unverified-v1.png",
+        "story-scenes/milestones/alignment-senders-cinematic/frame-02-scanning-v1.png",
+        "story-scenes/milestones/alignment-senders-cinematic/frame-03-verifying-v1.png",
+        "story-scenes/milestones/alignment-senders-cinematic/frame-04-locking-v1.png",
+        "story-scenes/milestones/alignment-senders-cinematic/frame-05-aligned-v1.png",
+        "story-scenes/milestones/alignment-senders-identified-v1.png"
+      ]
+    },
+    {
+      "id": "enforcement-intro",
+      "chapter": "enforcement",
+      "mode": "intro",
+      "cue": "00 · INTRO",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-intro.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-intro.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-intro-motion-b.png"
+      ],
+      "dialogueCue": "00 · INTRO",
+      "learningBeat": "Enforce only after authorized senders pass DMARC. p=reject is a request, not a guarantee."
+    },
+    {
+      "id": "enforcement-uad",
+      "chapter": "enforcement",
+      "mode": "uad",
+      "cue": "00.5 · DMARC BRIEF",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-uad.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-uad.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-uad-motion-b.png"
+      ],
+      "dialogueCue": "00.5 · DMARC BRIEF",
+      "learningBeat": "Moving from p=none toward quarantine and reject is a cautious rollout, not a protocol requirement."
+    },
+    {
+      "id": "enforcement-transition",
+      "chapter": "enforcement",
+      "mode": "transition",
+      "cue": "01 · POLICY GATE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-transition.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-transition.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-transition-motion-b.png"
+      ],
+      "dialogueCue": "01 · POLICY GATE",
+      "learningBeat": "Authorized senders must pass DMARC before enforcement rises."
+    },
+    {
+      "id": "enforcement-wave",
+      "chapter": "enforcement",
+      "mode": "wave",
+      "cue": "02 · HOLD THE GATE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-wave.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-wave.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-wave-motion-b.png"
+      ],
+      "dialogueCue": "02 · HOLD THE GATE",
+      "learningBeat": "Raise enforcement only when authorized mail is ready."
+    },
+    {
+      "id": "enforcement-boss",
+      "chapter": "enforcement",
+      "mode": "boss",
+      "cue": "03 · SPOOF DREADNOUGHT",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-boss.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-boss.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-boss-motion-b.png"
+      ],
+      "dialogueCue": "03 · SPOOF DREADNOUGHT",
+      "learningBeat": "Published policy is a request; receivers retain final handling control."
+    },
+    {
+      "id": "enforcement-milestone",
+      "chapter": "enforcement",
+      "mode": "milestone",
+      "cue": "04 · MISSION STEP COMPLETE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-milestone.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-milestone.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/enforcement-milestone-motion-b.png"
+      ],
+      "dialogueCue": "04 · MISSION STEP COMPLETE",
+      "learningBeat": "p=reject asks receivers to reject failures, but receivers make the final handling decision.",
+      "source": "story-scenes/milestones/enforcement-policy-enforced-v1.png",
+      "cinematicFrames": [
+        "story-scenes/milestones/enforcement-policy-cinematic/frame-01-gate-offline-v1.png",
+        "story-scenes/milestones/enforcement-policy-cinematic/frame-02-gate-rising-v1.png",
+        "story-scenes/milestones/enforcement-policy-cinematic/frame-03-shield-impact-v1.png",
+        "story-scenes/milestones/enforcement-policy-cinematic/frame-04-stabilizing-v1.png",
+        "story-scenes/milestones/enforcement-policy-cinematic/frame-05-policy-lock-v1.png",
+        "story-scenes/milestones/enforcement-policy-enforced-v1.png"
+      ]
+    },
+    {
+      "id": "monitoring-intro",
+      "chapter": "monitoring",
+      "mode": "intro",
+      "cue": "00 · INTRO",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-intro.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-intro.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-intro-motion-b.png"
+      ],
+      "dialogueCue": "00 · INTRO",
+      "learningBeat": "A DMARC failure is a clue to investigate. It is not proof of an attack."
+    },
+    {
+      "id": "monitoring-uad",
+      "chapter": "monitoring",
+      "mode": "uad",
+      "cue": "00.5 · DMARC BRIEF",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-uad.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-uad.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-uad-motion-b.png"
+      ],
+      "dialogueCue": "00.5 · DMARC BRIEF",
+      "learningBeat": "Reports are evidence: a failure can be abuse, a legitimate change, or still unknown."
+    },
+    {
+      "id": "monitoring-transition",
+      "chapter": "monitoring",
+      "mode": "transition",
+      "cue": "01 · WATCH SIGNAL",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-transition.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-transition.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-transition-motion-b.png"
+      ],
+      "dialogueCue": "01 · WATCH SIGNAL",
+      "learningBeat": "A changed route can need repair without being an attack."
+    },
+    {
+      "id": "monitoring-wave",
+      "chapter": "monitoring",
+      "mode": "wave",
+      "cue": "02 · TRIAGE THE SPIKE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-wave.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-wave.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-wave-motion-b.png"
+      ],
+      "dialogueCue": "02 · TRIAGE THE SPIKE",
+      "learningBeat": "Investigate failures before deciding what they mean."
+    },
+    {
+      "id": "monitoring-boss",
+      "chapter": "monitoring",
+      "mode": "boss",
+      "cue": "03 · SIGNAL HYDRA",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-boss.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-boss.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-boss-motion-b.png"
+      ],
+      "dialogueCue": "03 · SIGNAL HYDRA",
+      "learningBeat": "The three heads show why a DMARC failure needs evidence: threat, repair, or still unknown."
+    },
+    {
+      "id": "monitoring-milestone",
+      "chapter": "monitoring",
+      "mode": "milestone",
+      "cue": "04 · MISSION STEP COMPLETE",
+      "screenshot": "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-milestone.png",
+      "motionFrames": [
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-milestone.png",
+        "/games/dmarc-starfighter/story-scenes/screenshots/monitoring-milestone-motion-b.png"
+      ],
+      "dialogueCue": "04 · MISSION STEP COMPLETE",
+      "learningBeat": "This incident is resolved, but DMARC monitoring continues as new reports arrive.",
+      "source": "story-scenes/milestones/monitoring-hydra-cinematic/frame-06-v1.png",
+      "cinematicFrames": [
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-01-v1.png",
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-02-v1.png",
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-03-v1.png",
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-04-v1.png",
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-05-v1.png",
+        "story-scenes/milestones/monitoring-hydra-cinematic/frame-06-v1.png"
+      ]
+    }
+  ]
+}

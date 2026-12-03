@@ -1,0 +1,372 @@
+{
+  "version": 3,
+  "format": "mono 16-bit PCM WAV",
+  "sampleRate": 22050,
+  "provenance": "Original deterministic synthesis generated in-repository.",
+  "assets": [
+    {
+      "id": "start",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/start.wav",
+      "category": "sfx",
+      "durationSeconds": 0.62,
+      "loop": false
+    },
+    {
+      "id": "fire",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/fire.wav",
+      "category": "sfx",
+      "durationSeconds": 0.11,
+      "loop": false
+    },
+    {
+      "id": "spread",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/spread.wav",
+      "category": "sfx",
+      "durationSeconds": 0.16,
+      "loop": false
+    },
+    {
+      "id": "rail",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/rail.wav",
+      "category": "sfx",
+      "durationSeconds": 0.28,
+      "loop": false
+    },
+    {
+      "id": "hit",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/hit.wav",
+      "category": "sfx",
+      "durationSeconds": 0.1,
+      "loop": false
+    },
+    {
+      "id": "destroy",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/destroy.wav",
+      "category": "sfx",
+      "durationSeconds": 0.46,
+      "loop": false
+    },
+    {
+      "id": "enemy-fire",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/enemy-fire.wav",
+      "category": "sfx",
+      "durationSeconds": 0.16,
+      "loop": false
+    },
+    {
+      "id": "player-hit",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/player-hit.wav",
+      "category": "sfx",
+      "durationSeconds": 0.34,
+      "loop": false
+    },
+    {
+      "id": "shield",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/shield.wav",
+      "category": "sfx",
+      "durationSeconds": 0.28,
+      "loop": false
+    },
+    {
+      "id": "shield-break",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/shield-break.wav",
+      "category": "sfx",
+      "durationSeconds": 0.48,
+      "loop": false
+    },
+    {
+      "id": "pickup",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/pickup.wav",
+      "category": "sfx",
+      "durationSeconds": 0.3,
+      "loop": false
+    },
+    {
+      "id": "bomb",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/bomb.wav",
+      "category": "sfx",
+      "durationSeconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "roll",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/roll.wav",
+      "category": "sfx",
+      "durationSeconds": 0.25,
+      "loop": false
+    },
+    {
+      "id": "roll-ready",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/roll-ready.wav",
+      "category": "sfx",
+      "durationSeconds": 0.18,
+      "loop": false
+    },
+    {
+      "id": "scan",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/scan.wav",
+      "category": "sfx",
+      "durationSeconds": 0.55,
+      "loop": false
+    },
+    {
+      "id": "resolve-good",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/resolve-good.wav",
+      "category": "sfx",
+      "durationSeconds": 0.4,
+      "loop": false
+    },
+    {
+      "id": "resolve-threat",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/resolve-threat.wav",
+      "category": "sfx",
+      "durationSeconds": 0.42,
+      "loop": false
+    },
+    {
+      "id": "warning",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/warning.wav",
+      "category": "sfx",
+      "durationSeconds": 0.48,
+      "loop": false
+    },
+    {
+      "id": "boss",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/boss.wav",
+      "category": "sfx",
+      "durationSeconds": 0.86,
+      "loop": false
+    },
+    {
+      "id": "correct",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/correct.wav",
+      "category": "sfx",
+      "durationSeconds": 0.34,
+      "loop": false
+    },
+    {
+      "id": "wrong",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/wrong.wav",
+      "category": "sfx",
+      "durationSeconds": 0.34,
+      "loop": false
+    },
+    {
+      "id": "comms",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/comms.wav",
+      "category": "sfx",
+      "durationSeconds": 0.16,
+      "loop": false
+    },
+    {
+      "id": "life",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/life.wav",
+      "category": "sfx",
+      "durationSeconds": 0.62,
+      "loop": false
+    },
+    {
+      "id": "launch",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/launch.wav",
+      "category": "sfx",
+      "durationSeconds": 0.92,
+      "loop": false
+    },
+    {
+      "id": "core-connect",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/core-connect.wav",
+      "category": "sfx",
+      "durationSeconds": 0.42,
+      "loop": false
+    },
+    {
+      "id": "publish",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/publish.wav",
+      "category": "sfx",
+      "durationSeconds": 0.64,
+      "loop": false
+    },
+    {
+      "id": "boss-alarm",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/boss-alarm.wav",
+      "category": "sfx",
+      "durationSeconds": 0.78,
+      "loop": false
+    },
+    {
+      "id": "source-resolved",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/source-resolved.wav",
+      "category": "sfx",
+      "durationSeconds": 0.44,
+      "loop": false
+    },
+    {
+      "id": "friendly-saved",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/friendly-saved.wav",
+      "category": "sfx",
+      "durationSeconds": 0.36,
+      "loop": false
+    },
+    {
+      "id": "friendly-hit",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/friendly-hit.wav",
+      "category": "sfx",
+      "durationSeconds": 0.3,
+      "loop": false
+    },
+    {
+      "id": "alignment-lock",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/alignment-lock.wav",
+      "category": "sfx",
+      "durationSeconds": 0.62,
+      "loop": false
+    },
+    {
+      "id": "armor-hit",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/armor-hit.wav",
+      "category": "sfx",
+      "durationSeconds": 0.14,
+      "loop": false
+    },
+    {
+      "id": "gate-lock",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/gate-lock.wav",
+      "category": "sfx",
+      "durationSeconds": 0.48,
+      "loop": false
+    },
+    {
+      "id": "safe-lane",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/safe-lane.wav",
+      "category": "sfx",
+      "durationSeconds": 0.42,
+      "loop": false
+    },
+    {
+      "id": "policy-confirmed",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/policy-confirmed.wav",
+      "category": "sfx",
+      "durationSeconds": 0.78,
+      "loop": false
+    },
+    {
+      "id": "batch-arrival",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/batch-arrival.wav",
+      "category": "sfx",
+      "durationSeconds": 0.32,
+      "loop": false
+    },
+    {
+      "id": "scan-result",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/scan-result.wav",
+      "category": "sfx",
+      "durationSeconds": 0.42,
+      "loop": false
+    },
+    {
+      "id": "repair",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/repair.wav",
+      "category": "sfx",
+      "durationSeconds": 0.58,
+      "loop": false
+    },
+    {
+      "id": "hydra-split",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/hydra-split.wav",
+      "category": "sfx",
+      "durationSeconds": 0.48,
+      "loop": false
+    },
+    {
+      "id": "campaign-clear",
+      "path": "/games/dmarc-starfighter/production-v3/audio/sfx/campaign-clear.wav",
+      "category": "sfx",
+      "durationSeconds": 1.2,
+      "loop": false
+    },
+    {
+      "id": "shipyard-ambience",
+      "path": "/games/dmarc-starfighter/production-v3/audio/ambience/shipyard-ambience.wav",
+      "category": "ambience",
+      "durationSeconds": 8.0,
+      "loop": true
+    },
+    {
+      "id": "alignment-ambience",
+      "path": "/games/dmarc-starfighter/production-v3/audio/ambience/alignment-ambience.wav",
+      "category": "ambience",
+      "durationSeconds": 8.0,
+      "loop": true
+    },
+    {
+      "id": "fortress-percussion",
+      "path": "/games/dmarc-starfighter/production-v3/audio/ambience/fortress-percussion.wav",
+      "category": "ambience",
+      "durationSeconds": 8.0,
+      "loop": true
+    },
+    {
+      "id": "sensor-ambience",
+      "path": "/games/dmarc-starfighter/production-v3/audio/ambience/sensor-ambience.wav",
+      "category": "ambience",
+      "durationSeconds": 8.0,
+      "loop": true
+    },
+    {
+      "id": "title-squad-theme",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/title-squad-theme.wav",
+      "category": "music",
+      "durationSeconds": 29.0909,
+      "loop": true
+    },
+    {
+      "id": "boss-theme",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/boss-theme.wav",
+      "category": "music",
+      "durationSeconds": 12.6316,
+      "loop": true
+    },
+    {
+      "id": "game-over-lament",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/game-over-lament.wav",
+      "category": "music",
+      "durationSeconds": 16.0,
+      "loop": true
+    },
+    {
+      "id": "game-over-theme",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/game-over-theme.wav",
+      "category": "music",
+      "durationSeconds": 8.5714,
+      "loop": false
+    },
+    {
+      "id": "setup-synthwave",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/setup-synthwave.wav",
+      "category": "music",
+      "durationSeconds": 24.8276,
+      "loop": true
+    },
+    {
+      "id": "alignment-synthwave",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/alignment-synthwave.wav",
+      "category": "music",
+      "durationSeconds": 23.2258,
+      "loop": true
+    },
+    {
+      "id": "enforcement-synthwave",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/enforcement-synthwave.wav",
+      "category": "music",
+      "durationSeconds": 26.6667,
+      "loop": true
+    },
+    {
+      "id": "monitoring-synthwave",
+      "path": "/games/dmarc-starfighter/production-v3/audio/music/monitoring-synthwave.wav",
+      "category": "music",
+      "durationSeconds": 22.1538,
+      "loop": true
+    }
+  ]
+}

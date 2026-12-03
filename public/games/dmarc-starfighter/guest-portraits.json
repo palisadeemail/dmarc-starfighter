@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "description": "Helmeted portraits for the four playable chapter guests. Rae and Mia use alien variants in active gameplay; their approved human portraits remain archived alternatives.",
+  "portraits": [
+    {
+      "id": "tess-morgan",
+      "character": "Tess Morgan",
+      "chapter": "setup",
+      "role": "Domain Steward",
+      "publicPath": "/games/dmarc-starfighter/portraits/tess-morgan-avatar-v1.png",
+      "hudPath": "/games/dmarc-starfighter/tess-morgan-avatar-snes-v1.png"
+    },
+    {
+      "id": "rae-parker",
+      "character": "Rachel \"Rae\" Parker",
+      "chapter": "alignment",
+      "role": "Lifecycle Mail Lead",
+      "publicPath": "/games/dmarc-starfighter/portraits/rae-parker-avatar-v1.png",
+      "hudPath": "/games/dmarc-starfighter/rae-parker-avatar-snes-v1.png",
+      "activeVariant": {
+        "lineage": "Cometkin",
+        "publicPath": "/games/dmarc-starfighter/portraits/rae-parker-alien-helmet-v1.png",
+        "hudPath": "/games/dmarc-starfighter/rae-parker-alien-helmet-snes-v1.png"
+      }
+    },
+    {
+      "id": "owen-voss",
+      "character": "Owen Voss",
+      "chapter": "enforcement",
+      "role": "Risk Officer",
+      "publicPath": "/games/dmarc-starfighter/portraits/owen-voss-avatar-v1.png",
+      "hudPath": "/games/dmarc-starfighter/owen-voss-avatar-snes-v1.png"
+    },
+    {
+      "id": "mia-parker",
+      "character": "Mia Parker",
+      "chapter": "monitoring",
+      "role": "Vendor Integrations Engineer",
+      "publicPath": "/games/dmarc-starfighter/portraits/mia-parker-avatar-v1.png",
+      "hudPath": "/games/dmarc-starfighter/mia-parker-avatar-snes-v1.png",
+      "activeVariant": {
+        "lineage": "Pelagian",
+        "publicPath": "/games/dmarc-starfighter/portraits/mia-parker-alien-helmet-v1.png",
+        "hudPath": "/games/dmarc-starfighter/mia-parker-alien-helmet-snes-v1.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "version": 4,
+  "purpose": "Give every DMARC chapter a complete, distinct 16-bit hostile faction and boss",
+  "generationMode": "OpenAI built-in image generation plus deterministic SNES-scale transparent-atlas normalization",
+  "grid": { "columns": 4, "rows": 4, "cell": [256, 256] },
+  "rowRoles": ["scout", "wing", "jammer", "armored"],
+  "columnStates": ["cruise-a", "cruise-b", "attack", "damaged-or-destroyed"],
+  "atlases": [
+    {
+      "id": "setup-cinderbelt-raiders",
+      "level": "setup",
+      "faction": "Cinderbelt Raiders",
+      "path": "/games/dmarc-starfighter/production-v12/enemies/setup-cinderbelt-raiders-16bit-atlas-v12.png",
+      "size": [1024, 1024],
+      "mobs": ["Beacon Tick", "Towblade", "Noise Dish", "Bulk Breacher"]
+    },
+    {
+      "id": "alignment-meridian-mimics",
+      "level": "alignment",
+      "faction": "Meridian Mimics",
+      "path": "/games/dmarc-starfighter/production-v12/enemies/alignment-meridian-mimics-16bit-atlas-v12.png",
+      "size": [1024, 1024],
+      "mobs": ["Header Mite", "Lookalike Talon", "Auth Fogger", "False-Flag Bastion"]
+    },
+    {
+      "id": "enforcement-obsidian-legion",
+      "level": "enforcement",
+      "faction": "Obsidian Legion",
+      "path": "/games/dmarc-starfighter/production-v12/enemies/enforcement-obsidian-legion-16bit-atlas-v12.png",
+      "size": [1024, 1024],
+      "mobs": ["Policy Needle", "Quarantine Cutter", "Rule Scrambler", "Reject Ram"]
+    },
+    {
+      "id": "monitoring-auric-watchers",
+      "level": "monitoring",
+      "faction": "Auric Watchers",
+      "path": "/games/dmarc-starfighter/production-v12/enemies/monitoring-auric-watchers-16bit-atlas-v12.png",
+      "size": [1024, 1024],
+      "mobs": ["Echo Seed", "Batch Stalker", "Noise Bloom", "Archive Leviathan"]
+    }
+  ],
+  "bosses": [
+    {
+      "level": "setup",
+      "name": "DNS Deadlock",
+      "base": "/games/dmarc-starfighter/production-v12/bosses/setup-dns-deadlock-base-v12.png",
+      "parts": "/games/dmarc-starfighter/production-v12/bosses/setup-dns-deadlock-parts-v12.png",
+      "destruction": "/games/dmarc-starfighter/production-v12/bosses/setup-dns-deadlock-destruction-v12.png"
+    },
+    {
+      "level": "alignment",
+      "name": "Mimic Array",
+      "base": "/games/dmarc-starfighter/production-v12/bosses/alignment-mimic-array-base-v12.png",
+      "parts": "/games/dmarc-starfighter/production-v12/bosses/alignment-mimic-array-parts-v12.png",
+      "destruction": "/games/dmarc-starfighter/production-v12/bosses/alignment-mimic-array-destruction-v12.png"
+    },
+    {
+      "level": "enforcement",
+      "name": "Spoof Dreadnought",
+      "base": "/games/dmarc-starfighter/production-v12/bosses/enforcement-spoof-dreadnought-base-v12.png",
+      "parts": "/games/dmarc-starfighter/production-v12/bosses/enforcement-spoof-dreadnought-parts-v12.png",
+      "destruction": "/games/dmarc-starfighter/production-v12/bosses/enforcement-spoof-dreadnought-destruction-v12.png"
+    },
+    {
+      "level": "monitoring",
+      "name": "Signal Hydra",
+      "base": "/games/dmarc-starfighter/production-v12/bosses/monitoring-signal-hydra-base-v12.png",
+      "parts": "/games/dmarc-starfighter/production-v12/bosses/monitoring-signal-hydra-parts-v12.png",
+      "destruction": "/games/dmarc-starfighter/production-v12/bosses/monitoring-signal-hydra-destruction-v12.png"
+    }
+  ]
+}

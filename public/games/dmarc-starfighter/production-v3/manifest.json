@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "purpose": "Complete the protagonist, boss encounter, gameplay feedback, parallax, and audio production set",
+  "generationMode": "OpenAI built-in image generation plus original deterministic audio synthesis",
+  "defaultGrid": {
+    "columns": 4,
+    "rows": 4,
+    "cell": [313, 313],
+    "unusedEdge": [2, 2]
+  },
+  "sprites": [
+    {
+      "id": "avery-carter",
+      "path": "/games/dmarc-starfighter/production-v3/characters/avery/avery-carter-sheet-v3.png",
+      "size": [1254, 1254],
+      "frames": ["idle-a", "idle-b", "blink", "talk-a", "talk-b", "warning", "success", "signal-glitch", "visor-lower-1", "visor-lower-2", "mask-lift", "mask-lock", "comms-activate", "flight-ready", "tactical-concern", "mission-confirm"]
+    },
+    {
+      "id": "dockbreaker-parts",
+      "path": "/games/dmarc-starfighter/production-v3/boss-parts/dockbreaker-parts-v3.png",
+      "size": [1536, 1024],
+      "grid": { "columns": 4, "rows": 4, "cell": [384, 256], "unusedEdge": [0, 0] },
+      "frames": ["left-clamp-idle", "left-clamp-telegraph", "left-clamp-fire", "left-clamp-damaged", "right-clamp-idle", "right-clamp-telegraph", "right-clamp-fire", "right-clamp-damaged", "crane-idle", "crane-telegraph", "crane-sweep", "crane-damaged", "beam-ignite", "beam-grow", "beam-full", "beam-fade"]
+    },
+    {
+      "id": "mimic-array-parts",
+      "path": "/games/dmarc-starfighter/production-v3/boss-parts/mimic-array-parts-v3.png",
+      "size": [1254, 1254],
+      "frames": ["emitter-idle", "emitter-orbit", "emitter-fire", "emitter-destroy", "false-core-idle", "false-core-pulse", "false-core-reveal", "false-core-break", "true-core-hidden", "true-core-reveal", "true-core-vulnerable", "true-core-hit", "scan-small", "scan-medium", "scan-full", "identity-lock"]
+    },
+    {
+      "id": "spoof-dreadnought-parts",
+      "path": "/games/dmarc-starfighter/production-v3/boss-parts/spoof-dreadnought-parts-v3.png",
+      "size": [1254, 1254],
+      "frames": ["left-generator-shielded", "left-generator-telegraph", "left-generator-exposed", "left-generator-destroyed", "right-generator-shielded", "right-generator-telegraph", "right-generator-exposed", "right-generator-destroyed", "gun-deck-idle", "gun-deck-telegraph", "gun-deck-fire", "gun-deck-destroyed", "barrier-full", "barrier-crack", "barrier-break", "safe-lane"]
+    },
+    {
+      "id": "signal-hydra-parts",
+      "path": "/games/dmarc-starfighter/production-v3/boss-parts/signal-hydra-parts-v3.png",
+      "size": [1254, 1254],
+      "frames": ["hostile-a-idle", "hostile-a-scan", "hostile-a-fire", "hostile-a-sever", "hostile-b-idle", "hostile-b-scan", "hostile-b-split", "hostile-b-sever", "vendor-unresolved", "vendor-scan", "vendor-verified", "vendor-shielded", "beam-ignite", "beam-quarter", "beam-full", "beam-fade"]
+    },
+    {
+      "id": "pickups-core",
+      "path": "/games/dmarc-starfighter/production-v3/common/pickups-core-v3.png",
+      "size": [1254, 1254],
+      "frames": ["connection-hover-a", "connection-hover-b", "connection-collect-a", "connection-collect-b", "bomb-hover-a", "bomb-hover-b", "bomb-collect-a", "bomb-collect-b", "shield-hover-a", "shield-hover-b", "shield-collect-a", "shield-collect-b", "life-hover-a", "life-hover-b", "life-collect-a", "life-collect-b"]
+    },
+    {
+      "id": "pickups-weapons",
+      "path": "/games/dmarc-starfighter/production-v3/common/pickups-weapons-v3.png",
+      "size": [1254, 1254],
+      "frames": ["twin-hover-a", "twin-hover-b", "twin-collect-a", "twin-collect-b", "spread-hover-a", "spread-hover-b", "spread-collect-a", "spread-collect-b", "rail-hover-a", "rail-hover-b", "rail-collect-a", "rail-collect-b", "report-hover-a", "report-hover-b", "report-scan", "report-resolve"]
+    },
+    {
+      "id": "rail-projectiles",
+      "path": "/games/dmarc-starfighter/production-v3/common/rail-projectiles-v3.png",
+      "size": [1254, 1254],
+      "frames": ["rail-1-fly-a", "rail-1-fly-b", "rail-1-impact", "rail-1-fade", "rail-2-fly-a", "rail-2-fly-b", "rail-2-impact", "rail-2-fade", "rail-3-fly-a", "rail-3-fly-b", "rail-3-impact", "rail-3-fade", "armor-spark-small", "armor-spark-medium", "armor-pierce-flash", "armor-exit"]
+    },
+    {
+      "id": "learning-effects-journey",
+      "path": "/games/dmarc-starfighter/production-v3/common/learning-effects-journey-v3.png",
+      "size": [1254, 1254],
+      "frames": ["publish-1", "publish-2", "publish-3", "publish-4", "alignment-1", "alignment-2", "alignment-3", "alignment-4", "readiness-1", "readiness-2", "readiness-3", "readiness-4", "policy-1", "policy-2", "policy-3", "policy-4"]
+    },
+    {
+      "id": "learning-effects-monitoring",
+      "path": "/games/dmarc-starfighter/production-v3/common/learning-effects-monitoring-v3.png",
+      "size": [1254, 1254],
+      "frames": ["investigate-1", "investigate-2", "investigate-3", "investigate-4", "repair-1", "repair-2", "repair-3", "repair-4", "abuse-1", "abuse-2", "abuse-3", "abuse-4", "monitor-1", "monitor-2", "monitor-3", "monitor-4"]
+    }
+  ],
+  "parallax": [
+    { "id": "setup-midground", "path": "/games/dmarc-starfighter/production-v3/levels/setup/parallax-midground-v3.png", "size": [1024, 768], "depth": "midground" },
+    { "id": "setup-foreground", "path": "/games/dmarc-starfighter/production-v3/levels/setup/parallax-foreground-v3.png", "size": [1024, 768], "depth": "foreground" },
+    { "id": "alignment-midground", "path": "/games/dmarc-starfighter/production-v3/levels/alignment/parallax-midground-v3.png", "size": [1024, 768], "depth": "midground" },
+    { "id": "alignment-foreground", "path": "/games/dmarc-starfighter/production-v3/levels/alignment/parallax-foreground-v3.png", "size": [1024, 768], "depth": "foreground" },
+    { "id": "enforcement-midground", "path": "/games/dmarc-starfighter/production-v3/levels/enforcement/parallax-midground-v3.png", "size": [941, 836], "depth": "midground" },
+    { "id": "enforcement-foreground", "path": "/games/dmarc-starfighter/production-v3/levels/enforcement/parallax-foreground-v3.png", "size": [941, 836], "depth": "foreground" },
+    { "id": "monitoring-midground", "path": "/games/dmarc-starfighter/production-v3/levels/monitoring/parallax-midground-v3.png", "size": [941, 836], "depth": "midground" },
+    { "id": "monitoring-foreground", "path": "/games/dmarc-starfighter/production-v3/levels/monitoring/parallax-foreground-v3.png", "size": [941, 836], "depth": "foreground" }
+  ],
+  "ui": [
+    {
+      "id": "bottom-hud-desktop",
+      "path": "/games/dmarc-starfighter/production-v3/ui/bottom-hud-desktop-panel.png",
+      "size": [1648, 317],
+      "purpose": "Desktop bottom command deck with live HTML content bays"
+    },
+    {
+      "id": "bottom-hud-mobile",
+      "path": "/games/dmarc-starfighter/production-v3/ui/bottom-hud-mobile-panel.png",
+      "size": [1780, 456],
+      "purpose": "Landscape-mobile bottom control deck for joystick, actions, and status"
+    },
+    {
+      "id": "mission-radar-frame",
+      "path": "/games/dmarc-starfighter/production-v3/ui/mission-radar-frame-v1.png",
+      "size": [1254, 1254],
+      "purpose": "Generated SNES industrial radar plate with browser-animated sweep and contacts"
+    }
+  ],
+  "audioManifest": "/games/dmarc-starfighter/production-v3/audio/audio-manifest.json"
+}

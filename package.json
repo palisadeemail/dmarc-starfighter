@@ -1,0 +1,23 @@
+{
+  "name": "dmarc-starfighter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DMARC Star Fighter: a free browser game that teaches DMARC in four chapters.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "5.9.3",
+    "vite": "^7.0.0"
+  }
+}

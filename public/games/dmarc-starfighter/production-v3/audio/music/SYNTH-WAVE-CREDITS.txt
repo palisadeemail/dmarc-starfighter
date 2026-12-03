@@ -1,0 +1,12 @@
+SYNTH WAVE
+
+Creator: Alex McCulloch (OpenGameArt username: Pro Sensory)
+Source: https://opengameart.org/content/synth-wave-alex-mcculloch-august-172021
+Original file: alex_mcculloch_synth_wave.mp3
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+The source identifies the track as synth wave, public domain, and loopable.
+The creator requests that the name Alex McCulloch be included in game credits.
+
+Downloaded for DMARC Star Fighter on 2026-08-13.

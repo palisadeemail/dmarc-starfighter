@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "workflow": "CHARACTER_ASSET_WORKFLOW.md",
+  "actorClasses": {
+    "human-comms": ["idle-a", "idle-b", "blink", "talk-a", "talk-b", "warning", "success", "signal-glitch"],
+    "player": ["idle-a", "idle-b", "thrust-1", "thrust-2", "thrust-3", "thrust-4", "bank-left-1", "bank-left-2", "bank-left-3", "bank-right-1", "bank-right-2", "bank-right-3", "roll-1", "roll-2", "roll-3", "roll-4", "roll-5", "roll-6", "fire-a", "fire-b", "shield-a", "shield-impact", "hit-a", "hit-b", "respawn-a", "respawn-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8"],
+    "scout": ["fly-a", "fly-b", "fire-anticipation", "fire", "hit", "recoil", "evade-left", "evade-right", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5"],
+    "wing": ["fly-a", "fly-b", "bank-left-1", "bank-left-2", "bank-right-1", "bank-right-2", "fire-anticipation", "fire", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"],
+    "armored": ["fly-a", "fly-b", "armor-intact", "armor-crack", "armor-critical", "fire-anticipation", "fire-a", "fire-b", "hit", "heavy-hit", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"],
+    "jammer": ["fly-a", "fly-b", "jam-1", "jam-2", "jam-3", "jam-4", "break-a", "break-b", "hit", "heavy-hit", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"],
+    "elite": ["fly-a", "fly-b", "feint-left", "feint-right", "aim-1", "aim-2", "fire-aimed", "fire-radial", "hit", "heavy-hit", "enraged", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5"],
+    "legitimate-sender": ["cruise-a", "cruise-b", "warning-a", "warning-b", "shield-a", "shield-b", "repair-a", "repair-b", "restored-a", "restored-b", "escape-a", "escape-b", "friendly-hit-a", "friendly-hit-b", "saved-a", "saved-b"],
+    "unknown-source": ["unresolved-a", "unresolved-b", "scan-1", "scan-2", "scan-3", "scan-4", "hostile-reveal-1", "hostile-reveal-2", "hostile-reveal-3", "friendly-reveal-1", "friendly-reveal-2", "friendly-reveal-3", "unresolved-penalty", "evade", "hostile-exit", "friendly-exit"],
+    "mimic-fighter": ["disguise-a", "disguise-b", "disguise-flicker-a", "disguise-flicker-b", "hostile-reveal-1", "hostile-reveal-2", "fire-anticipation", "fire", "feint-left", "feint-right", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"],
+    "hydra-fragment": ["fly-a", "fly-b", "flex-a", "flex-b", "split-1", "split-2", "split-3", "split-4", "fire-anticipation", "fire", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"],
+    "turret": ["idle-a", "idle-b", "rotate-left", "rotate-right", "telegraph-a", "telegraph-b", "fire-a", "fire-b", "cooldown-a", "cooldown-b", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"],
+    "domain-beacon": ["dormant-a", "dormant-b", "connecting-1", "connecting-2", "connecting-3", "core-seated", "record-valid-a", "record-valid-b", "reporting-1", "reporting-2", "reporting-3", "healthy", "warning-a", "warning-b", "damaged", "restored"],
+    "boss": ["idle", "hit", "heavy-hit", "critical-a", "critical-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8", "destroy-9", "destroy-10", "destroy-11", "destroy-12"]
+  }
+}

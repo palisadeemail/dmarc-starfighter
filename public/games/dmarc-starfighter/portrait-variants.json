@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "description": "Human and alien helmeted communications-portrait variants. Mason remains the human hero; Casey and Eddie use their alien variants in active gameplay while the approved human versions remain archived alternatives.",
+  "variants": [
+    {
+      "id": "mason-helmeted",
+      "characterId": "mason",
+      "publicPath": "/games/dmarc-starfighter/portraits/mason-ranger-cole-helmet-v1.png",
+      "hudPath": "/games/dmarc-starfighter/mason-ranger-cole-helmet-snes-v1.png",
+      "role": "heroic starfighter-pilot mission intro"
+    },
+    {
+      "id": "casey-helmeted",
+      "characterId": "casey",
+      "publicPath": "/games/dmarc-starfighter/portraits/casey-monroe-helmet-v1.png",
+      "hudPath": "/games/dmarc-starfighter/casey-monroe-helmet-snes-v1.png",
+      "role": "cockpit-ready analyst mission intro"
+    },
+    {
+      "id": "eddie-helmeted",
+      "characterId": "eddie",
+      "publicPath": "/games/dmarc-starfighter/portraits/eddie-park-helmet-v1.png",
+      "hudPath": "/games/dmarc-starfighter/eddie-park-helmet-snes-v1.png",
+      "role": "mail-operations flight response"
+    },
+    {
+      "id": "casey-alien-helmeted",
+      "characterId": "casey",
+      "publicPath": "/games/dmarc-starfighter/portraits/casey-monroe-alien-helmet-v1.png",
+      "hudPath": "/games/dmarc-starfighter/casey-monroe-alien-helmet-snes-v1.png",
+      "role": "active Lumen Domain Analyst portrait"
+    },
+    {
+      "id": "eddie-alien-helmeted",
+      "characterId": "eddie",
+      "publicPath": "/games/dmarc-starfighter/portraits/eddie-park-alien-helmet-v1.png",
+      "hudPath": "/games/dmarc-starfighter/eddie-park-alien-helmet-snes-v1.png",
+      "role": "active Brineback Mail Engineer portrait"
+    }
+  ]
+}

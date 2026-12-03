@@ -1,0 +1,263 @@
+.socialScreen {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 52px);
+  min-height: 0;
+  padding: clamp(12px, 1.8vh, 24px) clamp(22px, 4vw, 48px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  background:
+    linear-gradient(rgba(1, 8, 18, 0.76), rgba(1, 8, 18, 0.9)),
+    url("/games/dmarc-starfighter/production-v4/social/world-signal-board-bg-v1.png") center / cover;
+}
+
+.titleSocialDock { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.titleSocialDock button { position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 8px; align-items: center; min-width: 0; min-height: 54px; padding: 6px 8px; text-align: left; }
+.titleSocialDock b { align-self: end; color: #f2f6fa; font-size: 11px; }
+.titleSocialDock small { align-self: start; overflow: hidden; color: #78b8f3; font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
+.titleSocialDock i { position: absolute; top: -7px; right: -5px; display: grid; place-items: center; width: 21px; height: 21px; color: #020710; border: 2px solid #d9ffe4; border-radius: 50%; background: #55dc84; font-size: 10px; font-style: normal; }
+.miniIcon { grid-row: 1 / 3; display: block; width: 32px; height: 32px; background-image: url("/games/dmarc-starfighter/production-v4/social/social-system-icons-v1.png"); background-repeat: no-repeat; background-size: 400% 400%; image-rendering: pixelated; }
+.boardMiniIcon { background-position: 0 0; }
+.dispatchMiniIcon { background-position: 33.333% 0; }
+
+.worldStanding { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 12px; align-items: center; margin: 18px 0; padding: 12px; border: 3px solid #315b80; background: #06111e; box-shadow: 4px 4px 0 #001429; }
+.worldStanding .miniIcon { width: 48px; height: 48px; }
+.worldStanding > div { display: grid; gap: 4px; }
+.worldStanding b { color: #78b8f3; font-size: 9px; letter-spacing: 0.12em; }
+.worldStanding strong { color: #f2f6fa; font-size: 12px; line-height: 1.4; }
+.worldStanding small { color: #9fc8e9; font-size: 8px; line-height: 1.4; }
+.worldStanding button { min-height: 44px; padding: 9px 12px; }
+.worldStanding.verifying { border-color: #ffd65a; }
+.worldStanding.verifying strong { color: #ffd65a; }
+.worldStanding.verified { border-color: #55dc84; background: #04150f; }
+.worldStanding.verified strong { color: #55dc84; }
+.worldStanding.local strong { color: #ffd65a; }
+
+.shareCardPreview { position: relative; width: min(100%, 520px); margin: 16px 0 20px; overflow: hidden; border: 3px solid #315b80; background: #020710; box-shadow: 5px 5px 0 #001429; }
+.shareCardPreview img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.shareCardPreview span { position: absolute; right: 0; bottom: 0; left: 0; padding: 8px 10px; border-top: 2px solid #315b80; color: #55dc84; background: rgba(2, 7, 16, 0.92); font-size: 8px; letter-spacing: 0.08em; }
+
+.socialScreen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, transparent 0 4px, rgba(120, 184, 243, 0.07) 4px 5px);
+}
+
+.boardHeader { display: flex; flex: none; align-items: end; justify-content: space-between; gap: 24px; }
+.boardHeader p,
+.dispatchCard > p { margin: 0 0 7px; color: #55dc84; font-size: 12px; font-weight: 900; letter-spacing: 0.16em; }
+.boardHeader h2,
+.dispatchCard h2 {
+  margin: 0;
+  font-size: clamp(38px, 6vw, 72px);
+  font-style: italic;
+  line-height: 0.9;
+  text-shadow: 4px 4px 0 #00519c;
+}
+.boardHeader h2 { font-size: clamp(26px, 3.4vw, 46px); }
+
+.closeClock { position: relative; display: grid; justify-items: end; min-width: 196px; padding: 9px 14px; border: 3px solid #315b80; background: #030b15; }
+.closeClock span { color: #9fc8e9; font-size: 10px; }
+.closeClock strong { color: #ffd65a; font-size: 21px; letter-spacing: 0.12em; }
+.closeClock i { position: absolute; right: 5px; bottom: 5px; color: #55dc84; font-style: normal; }
+
+.chapterTabs { display: grid; flex: none; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; margin: 10px 0 8px; }
+.chapterTabs button { min-width: 0; min-height: 44px; padding: 8px; font-size: 10px; }
+.chapterTabs button[aria-pressed="true"] { border-color: #55dc84; color: #55dc84; background: #092618; }
+
+.boardLayout { display: grid; flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); gap: 16px; min-height: 116px; }
+.tablePanel,
+.dispatchCard { border: 4px solid #315b80; background: rgba(3, 11, 21, 0.95); box-shadow: 6px 6px 0 #001429; }
+.tablePanel { display: flex; flex-direction: column; min-height: 116px; }
+.tableScroll { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.signalLabel { display: flex; flex: none; justify-content: space-between; gap: 16px; padding: 7px 12px; border-bottom: 3px solid #315b80; color: #78b8f3; background: #030b15; font-size: 9px; }
+.signalLabel span { color: #55dc84; }
+
+.leaderTable { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.leaderTable th { position: sticky; top: 0; z-index: 1; padding: 7px 12px; color: #78b8f3; background: #061526; font-size: 10px; text-align: left; }
+.leaderTable th:first-child { width: 74px; }
+.leaderTable th:nth-child(3) { width: 126px; text-align: right; }
+.leaderTable th:last-child { width: 72px; text-align: center; }
+.leaderTable td { padding: 9px 12px; border-top: 2px solid #183b5e; color: #dceaf4; font-size: 12px; }
+.leaderTable td:first-child { color: #ffd65a; font-weight: 900; }
+.leaderTable td:nth-child(3) { color: #fff; font-size: 14px; font-weight: 900; text-align: right; }
+.leaderTable td:last-child { color: #fff; font-weight: 900; text-align: center; }
+.leaderTable em { display: inline-block; margin-left: 5px; padding: 3px 4px; color: #03100a; background: #55dc84; font-size: 8px; font-style: normal; }
+.playerRow { outline: 3px solid #55dc84; outline-offset: -3px; background: rgba(85, 220, 132, 0.1); }
+.sharedRow { outline: 3px solid #ffd65a; outline-offset: -3px; background: rgba(255, 214, 90, 0.1); }
+.sharedRow td:first-child { color: #ffd65a; }
+.sharedTag { color: #1b1300 !important; background: #ffd65a !important; }
+.verified { color: #55dc84; }
+
+/* Share-link landing. The board is the first thing a visitor sees, so the run
+   they were sent takes the headline slot the scope title holds otherwise. */
+.challengeHeader { display: grid; flex: none; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 9px 20px; }
+.challengeHeader p { grid-column: 1 / -1; margin: 0; color: #ffd65a; font-size: clamp(9px, 1.4vh, 12px); font-weight: 900; letter-spacing: 0.16em; }
+.challengeHeader h2 { margin: 0; font-size: clamp(19px, calc(1vw + 1.5vh), 32px); font-style: italic; line-height: 0.95; overflow-wrap: anywhere; text-shadow: 4px 4px 0 #00519c; }
+.challengeScore { display: grid; justify-items: end; padding: 6px 12px; border: 3px solid #ffd65a; background: #171204; }
+.challengeScore strong { color: #ffd65a; font-size: clamp(19px, calc(1vw + 1.4vh), 32px); line-height: 1; }
+.challengeScore span { color: #9fc8e9; font-size: 8px; letter-spacing: 0.12em; }
+.challengeFacts { display: flex; flex-wrap: wrap; grid-column: 1 / -1; gap: 6px; margin: 2px 0 0; padding: 0; list-style: none; }
+.challengeFacts li { display: flex; gap: 6px; padding: 4px 7px; border: 2px solid #315b80; color: #fff; background: #061526; font-size: 10px; font-weight: 900; }
+.challengeFacts b { color: #78b8f3; font-weight: 900; }
+
+
+.socialIcon { width: 86px; height: 86px; margin-bottom: 12px; background-image: url("/games/dmarc-starfighter/production-v4/social/social-system-icons-v1.png"); background-repeat: no-repeat; background-size: 400% 400%; image-rendering: pixelated; }
+.dispatchIcon { width: 112px; height: 112px; background-position: 33.333% 0; }
+
+.socialActions { display: flex; flex: none; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.socialActions button { min-height: 44px; padding: 10px 14px; }
+.primaryAction { min-width: 190px; color: #020710 !important; border-color: #bdf4ce !important; background: #55dc84 !important; box-shadow: inset 3px 3px 0 #d9ffe4, inset -3px -3px 0 #23804a, 5px 5px 0 #0b4e29 !important; }
+.status { margin: 0; padding: 40px; color: #78b8f3; font-size: 13px; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+
+.dispatchScreen {
+  display: grid;
+  align-content: center;
+  background:
+    linear-gradient(rgba(1, 8, 18, 0.62), rgba(1, 8, 18, 0.78)),
+    url("/games/dmarc-starfighter/production-v4/social/daily-dispatch-bg-v1.png") center / cover;
+}
+.dispatchTopline { display: flex; justify-content: space-between; gap: 18px; width: min(880px, 100%); margin: 0 auto 10px; padding: 9px 14px; border: 3px solid #315b80; color: #78b8f3; background: #030b15; font-size: 10px; }
+.dispatchTopline b { color: #55dc84; }
+.dispatchCard { width: min(800px, calc(100% - 40px)); margin: 0 auto; padding: clamp(24px, 5vw, 48px); border-color: #ffd65a; text-align: center; }
+.dispatchCard .socialIcon { margin-right: auto; margin-left: auto; }
+.dispatchCard > span { display: block; margin: 14px 0; color: #78b8f3; font-size: 12px; }
+.dispatchStanding { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; margin: 22px 0; padding: 20px; border: 3px solid #315b80; text-align: left; background: #061526; }
+.dispatchStanding > strong { color: #ffd65a; font-size: clamp(58px, 9vw, 96px); line-height: 0.8; text-shadow: 5px 5px 0 #6f4f00; }
+.dispatchStanding b { color: #55dc84; font-size: 12px; }
+.dispatchStanding p { margin: 7px 0 0; color: #fff; font-size: 12px; }
+.medals { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
+.medals span { padding: 7px 9px; border: 2px solid #ffd65a; color: #ffd65a; background: #171204; font-size: 10px; }
+.dispatchCard small { color: #9fc8e9; font-size: 9px; }
+.dispatchEmpty { max-width: 600px; margin: 24px auto; color: #dceaf4; font: 600 18px/1.6 monospace; }
+.dispatchScreen > .socialActions { width: min(900px, 100%); margin-right: auto; margin-left: auto; }
+
+.titleSocialDock button,
+.worldStanding,
+.shareCardPreview,
+.closeClock,
+.chapterTabs button,
+.challengeScore,
+.challengeFacts li,
+.tablePanel,
+.dispatchCard,
+.socialActions button,
+.dispatchTopline,
+.dispatchStanding,
+.medals span {
+  border-radius: var(--pixel-corner, 10px);
+  corner-shape: bevel;
+}
+
+@media (max-width: 780px) {
+  .socialScreen { min-height: 0; padding: 24px 16px 34px; }
+  .boardHeader { align-items: start; }
+  .closeClock { min-width: 180px; }
+  .closeClock strong { font-size: 19px; }
+  .chapterTabs { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .challengeHeader { grid-template-columns: minmax(0, 1fr); }
+  .challengeScore { justify-items: start; }
+  .titleSocialDock { grid-template-columns: 1fr; }
+  .worldStanding { grid-template-columns: 42px minmax(0, 1fr); }
+  .worldStanding button { grid-column: 1 / -1; }
+  .boardHeader { display: grid; }
+  .closeClock { justify-items: start; }
+  .leaderTable th:first-child { width: 50px; }
+  .leaderTable th:nth-child(3) { width: 94px; }
+  .leaderTable th:last-child { width: 52px; }
+  .leaderTable th,
+  .leaderTable td { padding: 9px 6px; font-size: 9px; }
+  .leaderTable td:nth-child(3) { font-size: 11px; }
+  .dispatchCard { width: auto; }
+  .dispatchStanding { grid-template-columns: 1fr; text-align: center; }
+  .socialActions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .socialActions button { width: 100%; min-width: 0; }
+  .primaryAction { grid-column: 1 / -1; }
+}
+
+/* A phone held in landscape. The board is the point of this screen and it was
+   getting 127px of a 390px-tall phone: the headline, the clock, the scope tabs
+   and the action row each took a desktop-sized slice first. Everything that is
+   not the table stands down to one line, and the table takes what is left.
+   Scoped to touch devices so a short desktop window is untouched. */
+@media (orientation: landscape) and (max-height: 600px) and (pointer: coarse) and (hover: none) {
+  /* `calc(100% - 52px)` is a hard-coded guess at the chrome bar, which is 34px
+     here. Flex takes the real remainder instead. */
+  .socialScreen {
+    flex: 1 1 auto;
+    height: auto;
+    min-height: 0;
+    gap: 6px;
+    padding: 7px max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left));
+  }
+
+  .boardHeader { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+  .boardHeader p { margin: 0 0 2px; font-size: 9px; }
+  .boardHeader h2 { font-size: clamp(17px, 3cqw, 26px); }
+  .closeClock { min-width: 0; padding: 4px 9px; border-width: 2px; }
+  .closeClock span { font-size: 8px; }
+  .closeClock strong { font-size: 13px; }
+  .closeClock i { display: none; }
+
+  /* In fullscreen the chrome bar leaves the flex column and its two buttons
+     float over the top-right corner (game.module.css), which is exactly where
+     this clock sits. It steps aside by the width of that pair.
+
+     `[data-immersive]` rather than the `.immersive` class: that class is local
+     to game.module.css, and a CSS module cannot see another module's hashed
+     name. GameClient sets the attribute on the same element. */
+  :is(:fullscreen, [data-immersive]) .closeClock { margin-right: 188px; }
+
+  .chapterTabs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; margin: 0; }
+  .chapterTabs button { min-height: 30px; padding: 5px; font-size: 9px; }
+
+  .boardLayout { gap: 8px; min-height: 0; }
+  .tablePanel { min-height: 0; border-width: 2px; box-shadow: none; }
+  .signalLabel { padding: 4px 9px; border-bottom-width: 2px; font-size: 8px; }
+  .leaderTable th { padding: 4px 9px; font-size: 9px; }
+  .leaderTable td { padding: 5px 9px; border-top-width: 1px; font-size: 10px; }
+  .leaderTable td:nth-child(3) { font-size: 12px; }
+  .leaderTable th:first-child { width: 52px; }
+  .leaderTable th:nth-child(3) { width: 96px; }
+  .leaderTable th:last-child { width: 56px; }
+
+  .socialActions { gap: 7px; margin-top: 0; }
+  .socialActions button { min-height: 34px; padding: 6px 10px; font-size: 10px; }
+  .primaryAction { min-width: 130px; }
+
+  .worldStanding { gap: 8px; margin: 7px 0; padding: 7px; border-width: 2px; box-shadow: none; }
+  .worldStanding .miniIcon { width: 32px; height: 32px; }
+  .worldStanding button { min-height: 34px; padding: 6px 10px; }
+  .shareCardPreview { margin: 7px 0 9px; border-width: 2px; box-shadow: none; }
+
+  .challengeHeader { gap: 5px 12px; }
+  .challengeHeader p { font-size: 9px; }
+  .challengeHeader h2 { font-size: clamp(15px, 2.6cqw, 24px); }
+  .challengeScore { padding: 4px 9px; border-width: 2px; }
+  .challengeScore strong { font-size: clamp(15px, 2.6cqw, 24px); }
+  .challengeFacts li { padding: 3px 6px; border-width: 1px; font-size: 9px; }
+
+  .dispatchTopline { margin-bottom: 6px; padding: 4px 9px; border-width: 2px; font-size: 9px; }
+  .dispatchCard { width: min(800px, calc(100% - 16px)); padding: 10px 14px; }
+  .dispatchCard h2 { font-size: clamp(20px, 3.4cqw, 32px); }
+  .dispatchCard > span { margin: 7px 0; font-size: 10px; }
+  .socialIcon { width: 44px; height: 44px; margin-bottom: 6px; }
+  .dispatchIcon { width: 56px; height: 56px; }
+  .dispatchStanding { gap: 12px; margin: 9px 0; padding: 9px; border-width: 2px; }
+  .dispatchStanding > strong { font-size: clamp(32px, 6cqw, 56px); }
+  .dispatchStanding b { font-size: 10px; }
+  .dispatchStanding p { margin-top: 4px; font-size: 10px; }
+  .medals { gap: 5px; margin-bottom: 8px; }
+  .medals span { padding: 4px 6px; border-width: 1px; font-size: 9px; }
+  .dispatchEmpty { margin: 10px auto; font-size: 13px; line-height: 1.4; }
+}

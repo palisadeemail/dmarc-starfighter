@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "purpose": "Supplemental character sheets that complete the animation contract declared in CHARACTER_ASSET_WORKFLOW.md",
+  "generationMode": "OpenAI built-in image generation",
+  "defaultGrid": { "columns": 4, "rows": 4, "cell": [313, 313], "unusedEdge": [2, 2] },
+  "assets": [
+    {
+      "id": "player-movement",
+      "path": "/games/dmarc-starfighter/production-v2/characters/player/player-movement-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["thrust-1", "thrust-2", "thrust-3", "thrust-4", "bank-left-1", "bank-left-2", "bank-left-3", "bank-right-1", "bank-right-2", "bank-right-3", "roll-1", "roll-2", "roll-3", "roll-4", "roll-5", "roll-6"]
+    },
+    {
+      "id": "player-combat-damage",
+      "path": "/games/dmarc-starfighter/production-v2/characters/player/player-combat-damage-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["shield-a", "shield-impact", "hit-a", "hit-b", "fire-a", "fire-b", "respawn-a", "respawn-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8"]
+    },
+    {
+      "id": "scout-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/scout-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "fire-anticipation", "fire", "hit", "recoil", "evade-left", "evade-right", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8"]
+    },
+    {
+      "id": "wing-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/wing-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "bank-left-1", "bank-left-2", "bank-right-1", "bank-right-2", "fire-anticipation", "fire", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"]
+    },
+    {
+      "id": "armored-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/armored-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "armor-intact", "armor-crack", "armor-critical", "fire-anticipation", "fire-a", "fire-b", "hit", "heavy-hit", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"]
+    },
+    {
+      "id": "jammer-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/jammer-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "jam-1", "jam-2", "jam-3", "jam-4", "break-a", "break-b", "hit", "heavy-hit", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6"]
+    },
+    {
+      "id": "elite-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/elite-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "feint-left", "feint-right", "aim-1", "aim-2", "fire-aimed", "fire-radial", "hit", "heavy-hit", "enraged", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5"]
+    },
+    {
+      "id": "legitimate-sender-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/legitimate-sender-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["cruise-a", "cruise-b", "warning-a", "warning-b", "shield-a", "shield-b", "repair-a", "repair-b", "restored-a", "restored-b", "escape-a", "escape-b", "friendly-hit-a", "friendly-hit-b", "saved-a", "saved-b"]
+    },
+    {
+      "id": "unknown-source-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/unknown-source-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["unresolved-a", "unresolved-b", "scan-1", "scan-2", "scan-3", "scan-4", "hostile-reveal-1", "hostile-reveal-2", "hostile-reveal-3", "friendly-reveal-1", "friendly-reveal-2", "friendly-reveal-3", "unresolved-penalty", "evade", "hostile-exit", "friendly-exit"]
+    },
+    {
+      "id": "mimic-fighter-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/mimic-fighter-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["disguise-a", "disguise-b", "disguise-flicker-a", "disguise-flicker-b", "hostile-reveal-1", "hostile-reveal-2", "fire-anticipation", "fire", "feint-left", "feint-right", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"]
+    },
+    {
+      "id": "hydra-fragment-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/enemies/hydra-fragment-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["fly-a", "fly-b", "flex-a", "flex-b", "split-1", "split-2", "split-3", "split-4", "fire-anticipation", "fire", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"]
+    },
+    {
+      "id": "dock-fan-turret-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/world/dock-fan-turret-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["idle-a", "idle-b", "rotate-left", "rotate-right", "telegraph-a", "telegraph-b", "fire-a", "fire-b", "cooldown-a", "cooldown-b", "hit", "damaged", "destroy-1", "destroy-2", "destroy-3", "destroy-4"]
+    },
+    {
+      "id": "domain-beacon-complete",
+      "path": "/games/dmarc-starfighter/production-v2/characters/world/domain-beacon-complete-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["dormant-a", "dormant-b", "connecting-1", "connecting-2", "connecting-3", "core-seated", "record-valid-a", "record-valid-b", "reporting-1", "reporting-2", "reporting-3", "healthy", "warning-a", "warning-b", "damaged", "restored"]
+    },
+    {
+      "id": "dockbreaker-destruction",
+      "path": "/games/dmarc-starfighter/production-v2/characters/bosses/dockbreaker-destruction-sheet-v2.png",
+      "size": [1536, 1024],
+      "grid": { "columns": 4, "rows": 4, "cell": [384, 256], "unusedEdge": [0, 0] },
+      "frames": ["hit", "heavy-hit", "critical-a", "critical-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8", "destroy-9", "destroy-10", "destroy-11", "destroy-12"]
+    },
+    {
+      "id": "mimic-array-destruction",
+      "path": "/games/dmarc-starfighter/production-v2/characters/bosses/mimic-array-destruction-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["hit", "heavy-hit", "critical-a", "critical-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8", "destroy-9", "destroy-10", "destroy-11", "destroy-12"]
+    },
+    {
+      "id": "spoof-dreadnought-destruction",
+      "path": "/games/dmarc-starfighter/production-v2/characters/bosses/spoof-dreadnought-destruction-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["hit", "heavy-hit", "critical-a", "critical-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8", "destroy-9", "destroy-10", "destroy-11", "destroy-12"]
+    },
+    {
+      "id": "signal-hydra-destruction",
+      "path": "/games/dmarc-starfighter/production-v2/characters/bosses/signal-hydra-destruction-sheet-v2.png",
+      "size": [1254, 1254],
+      "frames": ["hit", "heavy-hit", "critical-a", "critical-b", "destroy-1", "destroy-2", "destroy-3", "destroy-4", "destroy-5", "destroy-6", "destroy-7", "destroy-8", "destroy-9", "destroy-10", "destroy-11", "destroy-12"]
+    }
+  ]
+}

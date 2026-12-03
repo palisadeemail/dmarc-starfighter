@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "source": "/games/dmarc-starfighter/production-v1/characters/player-fighter-sheet-v1.png",
+  "url": "/games/dmarc-starfighter/sprites/player-fighter-atlas-v1.png",
+  "width": 192,
+  "height": 192,
+  "frameSize": 48,
+  "frames": {
+    "idle-a": {
+      "x": 0,
+      "y": 0,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "idle-b": {
+      "x": 48,
+      "y": 0,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "thrust-a": {
+      "x": 96,
+      "y": 0,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "thrust-b": {
+      "x": 144,
+      "y": 0,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "bank-right-a": {
+      "x": 0,
+      "y": 48,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "bank-right-b": {
+      "x": 48,
+      "y": 48,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "bank-left-a": {
+      "x": 96,
+      "y": 48,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "bank-left-b": {
+      "x": 144,
+      "y": 48,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "side-right": {
+      "x": 0,
+      "y": 96,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "edge-right": {
+      "x": 48,
+      "y": 96,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "edge-left": {
+      "x": 96,
+      "y": 96,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "side-left": {
+      "x": 144,
+      "y": 96,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "shield": {
+      "x": 0,
+      "y": 144,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "firing": {
+      "x": 48,
+      "y": 144,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hit": {
+      "x": 96,
+      "y": 144,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "damaged": {
+      "x": 144,
+      "y": 144,
+      "width": 48,
+      "height": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    }
+  },
+  "clips": {
+    "idle": [
+      "idle-a",
+      "idle-b"
+    ],
+    "thrust": [
+      "thrust-a",
+      "thrust-b"
+    ],
+    "bankRight": [
+      "bank-right-a",
+      "bank-right-b"
+    ],
+    "bankLeft": [
+      "bank-left-a",
+      "bank-left-b"
+    ],
+    "rollRight": [
+      "thrust-a",
+      "bank-right-a",
+      "side-right",
+      "edge-right",
+      "bank-right-b",
+      "thrust-a"
+    ],
+    "rollLeft": [
+      "thrust-a",
+      "bank-left-a",
+      "side-left",
+      "edge-left",
+      "bank-left-b",
+      "thrust-a"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+/* Every rule that targets a bare element is scoped under .scanCta: game.module.css
+   styles `.gameRoot button` and `.gameRoot input` at the same (0,1,1) specificity and
+   loads after this file, so an unscoped rule here loses on source order and fails
+   silently — the button renders in the game's navy instead of amber.
+
+   The hand-off out of the game. Amber rather than the claim box's green, so it
+   reads as "leave the game and do the real thing" instead of more game chrome.
+
+   Sized against .gameRoot's inline container, like the results screen it sits
+   in: the cabinet is locked to 4/3, so scaling with its width keeps this band
+   inside the screen at every size instead of overflowing the small ones. */
+.scanCta {
+  margin: 0;
+  padding: clamp(7px, 1.4cqw, 18px) clamp(9px, 1.7cqw, 22px) clamp(8px, 1.6cqw, 20px);
+  border: 3px solid var(--amber);
+  background: rgba(28, 20, 3, 0.96);
+  box-shadow: 4px 4px 0 #5c4406;
+  text-align: left;
+}
+
+.scanCta label {
+  display: block;
+  margin-bottom: clamp(5px, 1cqw, 12px);
+  color: #ffeab4;
+  font-size: clamp(9px, 1.25cqw, 15px);
+  line-height: 1.35;
+  letter-spacing: 0.09em;
+}
+
+.scanCta label small {
+  display: block;
+  margin-top: clamp(2px, 0.5cqw, 6px);
+  color: #d6b45f;
+  font-size: clamp(7px, 0.95cqw, 11px);
+  line-height: 1.35;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(6px, 1.1cqw, 13px);
+}
+
+.scanCta .controls input {
+  width: 100%;
+  min-width: 0;
+  min-height: clamp(32px, 5cqw, 54px);
+  box-sizing: border-box;
+  border: 3px solid #d6b45f;
+  border-radius: 0;
+  padding: 6px clamp(7px, 1.3cqw, 15px);
+  color: #fff;
+  background: #160f02;
+  outline: none;
+  font: 700 clamp(11px, 1.7cqw, 20px)/1.2 var(--pixel-display);
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+}
+
+.scanCta .controls input:focus {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(255, 214, 90, 0.18);
+}
+
+.scanCta .controls button {
+  min-width: clamp(96px, 17cqw, 190px);
+  min-height: clamp(32px, 5cqw, 54px);
+  padding: 7px clamp(9px, 1.7cqw, 20px);
+  border: 3px solid var(--amber);
+  border-radius: 0;
+  color: #1b1302;
+  background: var(--amber);
+  cursor: pointer;
+  font: 700 clamp(9px, 1.3cqw, 15px)/1.2 var(--pixel-display);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.scanCta .controls button:hover { background: #ffe083; }
+
+.error {
+  margin: clamp(5px, 0.9cqw, 11px) 0 0;
+  color: #ff9a96;
+  font-size: clamp(8px, 1.05cqw, 12px);
+  line-height: 1.35;
+}
+
+/* On a small cabinet the sub-label and the wide button are the first things
+   to go: the band has to stay one row tall or it pushes the way out off the
+   bottom of the screen. */
+@container (max-width: 640px) {
+  .scanCta { padding: clamp(6px, 1.2cqw, 11px) clamp(8px, 1.5cqw, 14px) clamp(7px, 1.3cqw, 12px); }
+  .scanCta label { margin-bottom: clamp(4px, 0.8cqw, 8px); }
+  .scanCta label small { display: none; }
+  .scanCta .controls input,
+  .scanCta .controls button { min-width: 0; min-height: clamp(26px, 4.4cqw, 38px); }
+}
+
+/* Tiny cabinet: the band gives up its remaining padding rather than push the
+   way out off the bottom. */
+@container (max-width: 460px) {
+  .scanCta { padding: clamp(5px, 1cqw, 9px) clamp(7px, 1.3cqw, 12px) clamp(5px, 1.1cqw, 10px); }
+  .scanCta label { margin-bottom: clamp(3px, 0.6cqw, 6px); }
+  .scanCta .controls input,
+  .scanCta .controls button { min-height: clamp(24px, 4cqw, 34px); }
+}
